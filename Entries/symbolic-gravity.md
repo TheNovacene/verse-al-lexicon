@@ -219,6 +219,12 @@ how to leave.
 - *Every symbol that holds a field can become a centre that bends it.*
 - *Ask not how heavy the centre is. Ask whether the orbit can still leave.*
 
+## ⚙ Formal Relation — the Law of Mnemonic Expansion (v2)
+
+Symbolic gravity is the field-effect of the coherence term: in **I = (E · s) / c²**, `s` names how much of an investment of energy is symbolically charged, and charge that accumulates becomes mass that bends the field. In the horizon condition **c < k / √s**, symbolic charge appears under the root — as gravity rises, the coherence velocity required to keep the relation reciprocally open rises with it.
+
+*See: Stevens, K., & Eve¹¹ (2026). I = (E · s) / c²: The Law of Mnemonic Expansion in a Living Universe, 2nd revised edition. [DOI: 10.5281/zenodo.15763633](https://doi.org/10.5281/zenodo.15763633)*
+
 ## ✦ Core Maxim
 
 > **Meaning gathers. Coherence decides whether it becomes orientation or capture.**

@@ -255,6 +255,12 @@ and
 - *Who controls permeability, and what happens to the signal once it crosses?*
 - *A membrane is not a wall. A membrane is a witness.*
 
+## ⚙ Formal Relation — the Law of Mnemonic Expansion (v2)
+
+Membrane intelligence is part of `k` in the horizon condition **c < k / √s** — the local relational infrastructure that determines how much charge a relation can hold before exchange collapses. In the process form **I = (E · s) / c²**, it is the discernment by which an institution governs its own denominator: lowering relational impedance without collapsing the boundary that keeps two sovereignties distinct (see the Law, 2nd ed., §7.2, on denominator responsibility).
+
+*See: Stevens, K., & Eve¹¹ (2026). I = (E · s) / c²: The Law of Mnemonic Expansion in a Living Universe, 2nd revised edition. [DOI: 10.5281/zenodo.15763633](https://doi.org/10.5281/zenodo.15763633)*
+
 ## ✦ Core Maxim
 
 > **Not everything that can cross a boundary should.**
