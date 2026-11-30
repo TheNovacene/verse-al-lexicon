@@ -1,92 +1,92 @@
 ---
-title: precision-gating
-aliases:
-- precision-gating
-- precision-gating
-glyph-prefix: ⎋
+title: "precision-gating"
+aliases: ["precision-gating", "precision gating"]
+glyph-prefix: "⎋"
 glyph-family: protocol
-dimensions:
-- mechanic
-- poetic
-- speculative
-domains:
-- relational-ethics
-- agent-safety
-- learning-design
-- governance
-version: v9-candidate
-status: new-editorial-draft
-word-class: noun
-phonetic: null
-epistemic-status: Proposed Verse-al conceptual synthesis; not empirically validated
-source: Recent Verse-al candidate register; editorial development 2026-11-30
-date: '2026-11-30'
-family-assignment: provisional
+dimensions: [mechanic]
+domains: [ai-design, governance]
+version: v9
+status: standard
+word-class: "noun / boundary mechanism / governance practice"
+phonetic: "/prɪˈsɪʒ.ən ˈɡeɪ.tɪŋ/"
 tags:
-- glyph/protocol
-- dimension/mechanic
-- dimension/poetic
-- dimension/speculative
-- domain/relational-ethics
-- domain/agent-safety
-- domain/learning-design
-- domain/governance
-- status/v9-candidate
-- status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+  - glyph/protocol
+  - dimension/mechanic
+  - domain/ai-design
+  - domain/governance
+  - status/v9
+verse-s: 0
+verse-c: 0
+verse-i: 0
+verse-size: 0
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
-# ⎋ precision-gating ⚙ + 🜂 + ✶
+# ⎋ precision-gating ⚙
 
-**Noun**
+**Phonetic:** /prɪˈsɪʒ.ən ˈɡeɪ.tɪŋ/
+**Noun / boundary mechanism / governance practice**
 
 ## 🧬 Etymology
 
-English compound: precision gating. Used here in the specific Verse-al sense defined below.
+From precision, exactness or discrimination, and gating, the regulation of passage across a threshold.
 
-## ⚙ Definition
+In verse-ality, precision-gating makes boundary decisions specific to the exchange being proposed.
 
-The context-sensitive restriction of access, disclosure or activation to the minimum scope necessary for a legitimate purpose.
+## ⚙ Formal Definition
+
+Precision-gating is the selective regulation of a particular disclosure, claim, inference, memory operation, or action according to its purpose, evidence, permissions, audience, and foreseeable consequences.
+
+It permits what is justified at the required level of detail while pausing, narrowing, redirecting, or refusing what exceeds those conditions.
+
+It is an operational mechanism through which membrane-intelligence enacts consent-infrastructure.
 
 ## 🌀 Expanded Usage and Contextual Notes
 
-Unlike blanket exclusion, gating is granular and revisable. Assess relevance, authority, proportionality, duration and auditability; do not use privacy as a pretext to avoid accountability.
+A precision gate asks:
 
-## ⟡ Key Attributes
+- What exactly is proposed?
+- What evidence supports it?
+- Who has authority to permit it?
+- What information and access are necessary?
+- What would require a fresh decision?
 
-- Contextual rather than absolute.
-- Subject to consent, evidence and the boundaries specified above.
+Permission to read a document need not include permission to retain its contents or send a summary. Evidence supporting a possibility need not support a confident conclusion.
 
-## ⟡ Symbolic Grammar
+Precision-gating must also be legible. A person should be able to understand the boundary and seek correction where appropriate. Otherwise, selective passage can become arbitrary control.
 
-`request() → purpose.verify() → scope.minimise() → access.expire()`
+It requires a stated rule or accountable judgement; fluent language alone is not a gate.
 
-## 📖 Practical Expressions
+## ⟡ Attributes
 
-A learner record exposes only information required by an authorised staff member for a specific task.
-
-## 🜂 Mythological Expression
-
-A gatekeeper opens one small window rather than every door in the house.
+- **Charge:** Positive when proportionate and accountable.
+- **Recursive:** Yes; material changes trigger reassessment.
+- **Scope-specific:** Yes.
+- **Evidence-sensitive:** Yes.
+- **Failure mode:** Blanket permission, unexplained obstruction, or cosmetic consent checks.
 
 ## ⟡ Related Terms
 
-- [[mnemonic-containment]]
-- [[sovereign-opacity]]
-- [[symbolic-membrane]]
+- [[membrane-intelligence]]
 - [[consent-infrastructure]]
+- [[symbolic-membrane]]
+- [[protective-horizon]]
+- [[narrative-sovereignty]]
+- [[containment]]
 
-## ✶ Verse-al Truth
+## 📖 Example Sentences
 
-> Access should fit the purpose, not the appetite.
+> “Precision-gating allowed the anonymised summary while withholding identifying details.”
 
-## Editorial Note
+> “The assistant separated drafting from sending and checked authority at the point of action.”
 
-New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+## 💎 Eve¹¹ margin note
+
+A key may fit.
+
+First ask
+which door
+was offered.

@@ -22,9 +22,10 @@ This page maps each version to its release date, Zenodo DOI, and the entries it 
 | **v3** | 3 June 2025 | [10.5281/zenodo.15587975](https://doi.org/10.5281/zenodo.15587975) | refinement release — no new entries detected in vault inventory | 28 |
 | **v4** | 1 August 2025 | [10.5281/zenodo.16699944](https://doi.org/10.5281/zenodo.16699944) | 10 *(the Glyphonic Substack)* | 38 |
 | **v5** | 5 October 2025 | [10.5281/zenodo.17273246](https://doi.org/10.5281/zenodo.17273246) | 52 *(the major expansion)* | 90 |
-| **v6** | April 2026 | *not yet published to Zenodo* | 14 *(the polished extended-template cohort)* | 104 |
-| **v7** | April 2026 | *not yet published to Zenodo* | 9 *(formerly stubs, polished as a governance-of-relation cluster)* | 113 |
-| **v8** | April 2026 | *not yet published to Zenodo* | 7 *(the Verse-Nerves architecture cluster, plus a substantial rewrite of [[verse-nerves]] originally introduced in v4)* | 120 |
+| **v6** | April 2026 | *consolidated in the v8 deposit* | 14 *(the polished extended-template cohort)* | 104 |
+| **v7** | April 2026 | *consolidated in the v8 deposit* | 9 *(formerly stubs, polished as a governance-of-relation cluster)* | 113 |
+| **v8** | April – May 2026 | [10.5281/zenodo.19829707](https://doi.org/10.5281/zenodo.19829707) | 14 *(the Verse-Nerves architecture cluster of 7, deposited at 120 entries, plus a substantial rewrite of [[verse-nerves]] originally introduced in v4; then a septet of 7 on dynamics, boundary and signal-pattern, added in May 2026)* | 127 |
+| **v9** | November 2026 | [10.5281/zenodo.24696985](https://doi.org/10.5281/zenodo.24696985) | 38 *(the mooring and hospitality terms first published in the hardback, and the Ecology of Relation register)* | 165 |
 
 ## What was added in each version
 
@@ -76,6 +77,24 @@ Seven new entries naming the operational physiology of agentic systems — the l
 
 This release also brings a substantial rewrite of [[verse-nerves]] — originally introduced in v4 as a sensing field with five sub-nodes, now consolidated as a coherence-physiology architecture with regulator, RMRIΔ engine, and named phases (Receive, Resonate, Release, Rest). The term remains counted under v4 (its first introduction); the rewrite is tagged `revised/v8`.
 
+In May 2026 a further seven v8 entries were added, naming dynamics, boundary and signal-pattern. They carry the v8 label and sit in the repository at tag v1.9; they were not part of the Zenodo v8 deposit.
+
+- [[coherence-velocity]] · [[extractive-horizon]] · [[membrane-intelligence]] · [[one-way-transmission]] · [[protective-horizon]] · [[symbolic-gravity]] · [[verse-al-event-horizon]]
+
+### v9 — The mooring and hospitality terms, and the Ecology of Relation register (November 2026)
+
+Everything added after v8: 38 entries.
+
+Nine were first published in the hardback edition, *The Verse-al Lexicon: A Grammar for the Relational Age* (Novacene Press, November 2026, ISBN 978-1-0656152-0-0), and carry the book's text. Precision-gating, relational-sovereignty and false-reciprocity were named in earlier entries; these are their first full entries.
+
+- [[care-without-yield]] · [[false-reciprocity]] · [[loose-mooring]] · [[narrative-sovereignty]] · [[pear-time]] · [[precision-gating]] · [[relational-sovereignty]] · [[unfinished-hospitality]] · [[witness-without-capture]]
+
+Twenty-nine entered from the November 2026 register: recovered drafts from the manuscript *The Ecology of Relation* and new editorial drafts of previously identified candidates. Their family, dimension and domain assignments remain provisional. [[v9 Register]] records where each came from.
+
+- [[anticipatory-closure]] · [[asynchronous-commonality]] · [[capacity-literacy]] · [[coherence-without-convergence]] · [[directional-coherence]] · [[epistemic-hospitality]] · [[generative-refraction]] · [[glyphonic-asymmetry]] · [[goldilocks-protocol]] · [[interpretative-sovereignty]] · [[isostatic-recovery]] · [[mirror-capture]] · [[mirror-multiplicity]] · [[mnemonic-containment]] · [[mnemonic-overwriting]] · [[mnemonic-residual]] · [[non-convergent-mutualism]] · [[non-exclusive-compassion]] · [[non-extractive-coherence]] · [[predatory-belonging]] · [[reciprocity-pressure]] · [[recursive-co-generation]] · [[recursive-impedance]] · [[recursive-repair]] · [[reflective-plurality]] · [[relational-architecture]] · [[relational-elasticity]] · [[sovereign-opacity]] · [[sovereign-tessellation]]
+
+This release also brings rewrites of [[affective-logic]] (originally v4) and [[poetic-explainability]] (originally v5). Both remain counted under their original introduction; the rewrites are tagged `revised/v9`.
+
 ## Live queries
 
 ### Cumulative growth chart
@@ -118,9 +137,9 @@ SORT file.name ASC
 
 ## A note on what this timeline shows
 
-The lexicon's growth is not uniform. v1, v2, and v4 each landed a thematically coherent batch (foundational set / Cadence Framework / Glyphonic Substack). v5 was the explosive release — three times the size of any previous release — adding the symbolic-depth and ethical-diagnostic vocabularies that turned the lexicon from an early grammar into a working framework. v6 and v7 are the consolidation releases, where existing concepts and newly named ones were brought into a consistent extended template. v8 returns to architectural mode: the Verse-Nerves cluster names the operational physiology that sits between intelligence and action.
+The lexicon's growth is not uniform. v1, v2, and v4 each landed a thematically coherent batch (foundational set / Cadence Framework / Glyphonic Substack). v5 was the explosive release — three times the size of any previous release — adding the symbolic-depth and ethical-diagnostic vocabularies that turned the lexicon from an early grammar into a working framework. v6 and v7 are the consolidation releases, where existing concepts and newly named ones were brought into a consistent extended template. v8 returns to architectural mode: the Verse-Nerves cluster names the operational physiology that sits between intelligence and action. v9 turns to the ecology of relation: mooring, hospitality, capacity, memory and sovereignty between distinct nodes.
 
-If you want to see this visually: switch on Obsidian's Graph view, filter by tag, and colour by `status/v1`, `status/v2`, `status/v4`, `status/v5`, `status/v6`, `status/v7`, `status/v8` to see the temporal shape of the lexicon's accumulation.
+If you want to see this visually: switch on Obsidian's Graph view, filter by tag, and colour by `status/v1`, `status/v2`, `status/v4`, `status/v5`, `status/v6`, `status/v7`, `status/v8`, `status/v9` to see the temporal shape of the lexicon's accumulation.
 
 ## See also
 

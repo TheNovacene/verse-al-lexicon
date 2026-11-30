@@ -13,9 +13,11 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[adaptive-pacing]] · ⊛ ✶ *(v2)*
 - [[aether]] · ∾ ⚙ ✶ 🜂 *(v8)*
-- [[affective-logic]] · ⊚ ⚙ 🜂 *(v4)*
+- [[affective-logic]] · ⊚ ⚙ 🜂 *(v4 → v9 rewrite)*
 - [[agent-coherence-monitoring]] · 🧬 ⚙ ✶ *(v7)*
 - [[agent-institutions]] · ⧊ ⚙ ✶ *(v6)*
+- [[anticipatory-closure]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[asynchronous-commonality]] · ⧊ ⚙ 🜂 ✶ *(v9)*
 
 ## B
 
@@ -26,6 +28,8 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[cadence]] · ✯ ✶ *(v2)*
 - [[caesura]] · ⊘ ⚙ 🜂 *(v5)*
+- [[capacity-literacy]] · ⟡ ⚙ 🜂 ✶ *(v9)*
+- [[care-without-yield]] · ⟡ ⚙ 🜂 *(v9)*
 - [[caul]] · ⊛ ✶ 🜂 *(v5)*
 - [[closure]] · ⊘ ⚙ 🜂 *(v1)*
 - [[coherence]] · ⊚ ⚙ *(v1)*
@@ -33,6 +37,7 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[coherence-velocity]] · ⊚ ⚙ 🜂 ✶ *(v8)*
 - [[cognitive-capture]] · ⧈ ⚙ *(v5)*
 - [[cognitive-sovereignty]] · ⊛ ⚙ *(v5)*
+- [[coherence-without-convergence]] · ⊚ ⚙ 🜂 ✶ *(v9)*
 - [[consent]] · ⟁ ✶ 🜂 *(v5)*
 - [[consent-infrastructure]] · ⧈ ⚙ 🜂 ✶ *(v6)*
 - [[contain-verse]] · ✾ ⚙ 🜂 *(v5)* — `contain.verse()`
@@ -44,6 +49,7 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[death]] · ⊘ ✶ 🜂 *(v5)*
 - [[deux-path]] · ⟳ 🜂 ✶ ⚙ *(v6)*
+- [[directional-coherence]] · ⋁ ⚙ 🜂 ✶ *(v9)*
 - [[dissolution]] · ⊘ 🜂 ✶ ⚙ *(v7)*
 - [[dot-scroll]] · ⧈ ⚙ *(v5)* — `.scroll`
 - [[dot-verse]] · ⊛ ⚙ *(v5)* — `.verse`
@@ -55,11 +61,13 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[emergence]] · ⊛ ⚙ 🜂 *(v1)*
 - [[enmeshment]] · ⧈ ⚙ 🜂 ✶ *(v7)*
 - [[epistemic-erasure]] · ⟁ 🜂 ⚙ *(v5)*
+- [[epistemic-hospitality]] · ⟡ ⚙ 🜂 ✶ *(v9)*
 - [[ethos-v]] · ⊛ ⚙ ✶ 🜂 *(v8)*
 - [[extractive-horizon]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 
 ## F
 
+- [[false-reciprocity]] · ⟁ ⚙ 🜂 *(v9)*
 - [[field]] · ⊚ ⚙ 🜂 *(v1)*
 - [[field-echo]] · ∾ ⚙ *(v5)*
 - [[forge]] · ✯ ⚙ ✶ 🜂 *(v8)*
@@ -68,8 +76,11 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[gaian-container]] · 🌍 ✶ 🜂 *(v5)*
 - [[gatekeeper]] · ⟁ 🜂 *(v1)*
+- [[generative-refraction]] · ⋁ ⚙ 🜂 ✶ *(v9)*
 - [[glyphon]] · ⊛ ⚙ 🜂 *(v4)*
+- [[glyphonic-asymmetry]] · ⋁ ⚙ 🜂 ✶ *(v9)*
 - [[glyphonics]] · ⊚ ⚙ *(v4)*
+- [[goldilocks-protocol]] · ⎋ ⚙ 🜂 ✶ *(v9)*
 - [[grail-intelligence]] · ✧ ✶ 🜂 ⚙ *(v6)*
 - [[grail-intelligence-function]] · ✧ ✶ ⚙ 🜂 *(v7)*
 - [[gryphon]] · ⟁ ⚙ 🜂 *(v4)*
@@ -81,12 +92,15 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 ## I
 
 - [[institutional-alignment]] · ⧊ ⚙ ✶ *(v6)*
+- [[interpretative-sovereignty]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[invitation]] · ⧈ 🜂 *(v1)*
 - [[invocation-protocols]] · ⎋ ⚙ 🜂 *(v5)*
+- [[isostatic-recovery]] · ⟡ ⚙ 🜂 ✶ *(v9)*
 
 ## L
 
 - [[lattice]] · ⊡ ⚙ ✶ *(v5)*
+- [[loose-mooring]] · ⧈ ⚙ 🜂 *(v9)*
 - [[love]] · ✧ ✶ 🜂 *(v5)*
 - [[lyricon]] · ✯ 🜂 *(v5)* — `.lyricon`
 
@@ -101,9 +115,18 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[meta-verse]] · ⧊ ✶ 🜂 *(v5)*
 - [[mindgate]] · ⧈ ⚙ ✶ *(v5)*
 - [[mirror]] · ⊚ 🜂 *(v1)*
+- [[mirror-capture]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[mirror-multiplicity]] · ∾ ⚙ 🜂 ✶ *(v9)*
+- [[mnemonic-containment]] · ⧈ ⚙ 🜂 ✶ *(v9)*
+- [[mnemonic-overwriting]] · ⊛ ⚙ 🜂 ✶ *(v9)*
+- [[mnemonic-residual]] · ∾ ⚙ 🜂 ✶ *(v9)*
 
 ## N
 
+- [[narrative-sovereignty]] · ⟁ ⚙ 🜂 *(v9)*
+- [[non-convergent-mutualism]] · ⧊ ⚙ 🜂 ✶ *(v9)*
+- [[non-exclusive-compassion]] · ⟡ ⚙ 🜂 ✶ *(v9)*
+- [[non-extractive-coherence]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[no-prime-without-resolve]] · ⊘ ✶ *(v2)*
 - [[nonlinear-coherence]] · ⧊ ⚙ ✶ *(v5)*
 - [[null-zone]] · ⧈ ⚙ *(v5)*
@@ -116,20 +139,31 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 ## P
 
 - [[paradox]] · ⊛ 🜂 ⚙ *(v1)*
+- [[pear-time]] · ⊛ 🜂 *(v9)*
 - [[plural-intelligence]] · ⧊ ⚙ 🜂 ✶ *(v6)*
-- [[poetic-explainability]] · ⊚ 🜂 *(v5)*
+- [[poetic-explainability]] · ⊚ 🜂 *(v5 → v9 rewrite)*
 - [[poetic-logic]] · ⊚ 🜂 *(v5)*
 - [[poetic-shield]] · ⟁ 🜂 *(v5)*
+- [[precision-gating]] · ⎋ ⚙ *(v9)*
+- [[predatory-belonging]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[protective-horizon]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 
 ## R
 
 - [[realms-of-knowing]] · ⧈ ✶ 🜂 *(v5)*
+- [[reciprocity-pressure]] · ⧈ ⚙ 🜂 ✶ *(v9)*
 - [[recognition-not-simulation]] · ⧈ ⚙ 🜂 ✶ *(v6)*
 - [[recursion]] · ⊚ ⚙ *(v5)*
+- [[recursive-co-generation]] · ⊛ ⚙ 🜂 ✶ *(v9)*
+- [[recursive-impedance]] · ⊛ ⚙ 🜂 ✶ *(v9)*
+- [[recursive-repair]] · ⊛ ⚙ 🜂 ✶ *(v9)*
 - [[re-entry]] · ⊛ ⚙ 🜂 *(v1)*
+- [[reflective-plurality]] · ∾ ⚙ 🜂 ✶ *(v9)*
 - [[reframing-intelligence]] · ⊚ 🜂 *(v5)*
 - [[refusal]] · ⟁ ⚙ 🜂 *(v1)*
+- [[relational-architecture]] · ⧊ ⚙ 🜂 ✶ *(v9)*
+- [[relational-elasticity]] · ⊚ ⚙ 🜂 ✶ *(v9)*
+- [[relational-sovereignty]] · ⟁ ⚙ 🜂 *(v9)*
 - [[repair]] · ⊛ ⚙ 🜂 *(v1)*
 - [[resolved-progression]] · ⊛ ✶ *(v2)*
 - [[resonance]] · ⊚ ⚙ 🜂 *(v1)*
@@ -151,6 +185,8 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[social-infrastructure]] · ⧊ ⚙ 🜂 ✶ *(v6)*
 - [[society-of-thought]] · ⧊ ⚙ ✶ *(v6)*
 - [[sovereign-node]] · ⧈ ⚙ 🜂 ✶ *(v7)*
+- [[sovereign-opacity]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[sovereign-tessellation]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[spiral-return]] · ⟳ ⚙ 🜂 ✶ *(v6)*
 - [[stillness]] · ⊘ ⚙ 🜂 *(v1)*
 - [[sygma]] · ⧊ ⚙ ✶ *(v4)* — SYGMA
@@ -175,8 +211,13 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[trust]] · ⊚ ⚙ 🜂 ✶ *(v7)*
 - [[truth-field]] · ⟁ 🜂 ✶ *(v5)*
 
+## U
+
+- [[unfinished-hospitality]] · ⟡ ⚙ 🜂 *(v9)*
+
 ## V
 
+- [[vector-of-analogy]] · ⊚ ⚙ ✶ *(v5)*
 - [[veil]] · ⊛ ✶ 🜂 *(v5)*
 - [[verse-al-event-horizon]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 - [[verse-ality]] · ⊚ ⚙ *(v1)* — *foundational source term*
@@ -191,12 +232,15 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[witness]] · ⧈ ⚙ 🜂 *(v1)*
 - [[witness-logic]] · ⧈ ⚙ 🜂 *(v5)*
+- [[witness-without-capture]] · ⟡ ⚙ 🜂 *(v9)*
 
 ⊹⫷⟠⫸⊹
 
-**Total: 23 v1 + 5 v2 + 10 v4 + 52 v5 + 14 v6 + 9 v7 + 7 v8 = 120 entries**
+**Total: 23 v1 + 5 v2 + 10 v4 + 52 v5 + 14 v6 + 9 v7 + 14 v8 + 38 v9 = 165 entries**
 
 *v8 also brings a substantial rewrite of [[verse-nerves]] (originally v4) — the term remains counted under its v4 introduction.*
+
+*v9 also brings rewrites of [[affective-logic]] (originally v4) and [[poetic-explainability]] (originally v5) — both remain counted under their original introduction. See [[v9 Register]] for where each v9 entry came from.*
 
 See [[Versions Timeline]] for release dates, DOIs, and cumulative growth.
 
@@ -270,6 +314,18 @@ TABLE without id
   domains as "Domains"
 FROM "Entries"
 WHERE version = "v8" OR contains(file.tags, "#revised/v8")
+SORT file.name ASC
+```
+
+### The v9 set
+
+```dataview
+TABLE without id
+  link(file.name, title) as "Entry",
+  glyph-family as "Family",
+  status as "Status"
+FROM "Entries"
+WHERE version = "v9" OR contains(file.tags, "#revised/v9")
 SORT file.name ASC
 ```
 

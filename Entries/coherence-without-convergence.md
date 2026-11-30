@@ -14,7 +14,7 @@ domains:
 - agent-safety
 - learning-design
 - governance
-version: v9-candidate
+version: v9
 status: new-editorial-draft
 word-class: noun
 phonetic: null
@@ -31,16 +31,16 @@ tags:
 - domain/agent-safety
 - domain/learning-design
 - domain/governance
-- status/v9-candidate
+- status/v9
 - status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+verse-s: 0
+verse-c: 0
+verse-i: 0
+verse-size: 0
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
 # ⊚ coherence without convergence ⚙ + 🜂 + ✶

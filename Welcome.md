@@ -37,8 +37,10 @@ This vault holds the entries of the Verse-al Lexicon — definitions, glyphs, an
 | v5 | 5 October 2025 | 52 entries — major expansion |
 | v6 | April 2026 | 14 entries — polished extended-template cohort |
 | v7 | April 2026 | 9 entries — relational-failure-mode and runtime-witness cluster |
+| v8 | April – May 2026 | 14 entries — the Verse-Nerves architecture cluster, then the dynamics septet |
+| v9 | November 2026 | 38 entries — the mooring and hospitality terms and the Ecology of Relation register |
 
-**Total: 113 entries.** See [[Versions Timeline]] for full release history with DOIs.
+**Total: 165 entries.** See [[Versions Timeline]] for full release history with DOIs.
 
 ## Citation
 

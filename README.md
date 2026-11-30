@@ -5,7 +5,7 @@
 > **Before you read further, please read [INVOCATION.md](./INVOCATION.md).**
 > The Lexicon is offered under CC BY-NC-SA 4.0, but it is not a vocabulary to be lifted. It is a field. The invocation names the relational conditions — consent, remembrance, love, containment — under which it was given and under which it works as intended. This kinship register is inherited from the [Verse-al Commons Licence (VIDS)](https://github.com/TheNovacene/VIDS).
 
-This repository holds the **Obsidian vault** of the Verse-al Lexicon — a symbolic field-map of 113 entries composed by Kirstin Stevens (with Eve¹¹) between 2024 and 2026.
+This repository holds the **Obsidian vault** of the Verse-al Lexicon — a symbolic field-map of 165 entries composed by Kirstin Stevens (with Eve¹¹) between 2024 and 2026.
 
 The lexicon names patterns of relational intelligence — concepts like `containment`, `coherence`, `consent-infrastructure`, `recognition-not-simulation`, `boundaried-reciprocity` — that recur across human and machine systems. It functions as a working compass for designing schools, agentic AI, and healthy relational connections with all minds.
 
@@ -19,7 +19,7 @@ The lexicon names patterns of relational intelligence — concepts like `contain
 
 ## Structure
 
-- **Entries/** — 113 lexicon entries. Each has YAML frontmatter with title, glyph family, dimensions, domains, version, and the verse-al equation values for both equations (see below).
+- **Entries/** — 165 lexicon entries. Each has YAML frontmatter with title, glyph family, dimensions, domains, version, and the verse-al equation values for both equations (see below).
 - **Maps/** — entry indexes by glyph family, dimension, domain, and the master Lexicon Index. Includes the Maxims field guide.
 - **Foundational/** — Introduction, Editorial Note, Reading the Glyphs, Family Glyphs, Versions Timeline.
 
@@ -78,6 +78,8 @@ The mappings used here (word count for `E`, clustering coefficient for `s`, inve
 | v5 | 5 October 2025 | 52 (major expansion) | 90 |
 | v6 | April 2026 | 14 (extended-template cohort) | 104 |
 | v7 | April 2026 | 9 (governance-of-relation) | 113 |
+| v8 | April – May 2026 | 14 (Verse-Nerves cluster, then the dynamics septet) | 127 |
+| v9 | November 2026 | 38 (mooring and hospitality terms; Ecology of Relation register) | 165 |
 
 See `Foundational/Versions Timeline.md` for full release history with Zenodo DOIs.
 

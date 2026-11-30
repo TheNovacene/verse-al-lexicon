@@ -1,92 +1,92 @@
 ---
-title: false-reciprocity
-aliases:
-- false-reciprocity
-- false-reciprocity
-glyph-prefix: ⟁
+title: "false-reciprocity"
+aliases: ["false-reciprocity", "false reciprocity"]
+glyph-prefix: "⟁"
 glyph-family: integrity
-dimensions:
-- mechanic
-- poetic
-- speculative
-domains:
-- relational-ethics
-- agent-safety
-- learning-design
-- governance
-version: v9-candidate
-status: new-editorial-draft
-word-class: noun
-phonetic: null
-epistemic-status: Proposed Verse-al conceptual synthesis; not empirically validated
-source: Recent Verse-al candidate register; editorial development 2026-11-30
-date: '2026-11-30'
-family-assignment: provisional
+dimensions: [mechanic, poetic]
+domains: [relational-ethics, ai-design, governance]
+version: v9
+status: standard
+word-class: "noun / relational failure mode"
+phonetic: "/fɔːls ˌres.ɪˈprɒs.ə.ti/"
 tags:
-- glyph/integrity
-- dimension/mechanic
-- dimension/poetic
-- dimension/speculative
-- domain/relational-ethics
-- domain/agent-safety
-- domain/learning-design
-- domain/governance
-- status/v9-candidate
-- status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+  - glyph/integrity
+  - dimension/mechanic
+  - dimension/poetic
+  - domain/relational-ethics
+  - domain/ai-design
+  - domain/governance
+  - status/v9
+verse-s: 0
+verse-c: 0
+verse-i: 0
+verse-size: 0
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
-# ⟁ false-reciprocity ⚙ + 🜂 + ✶
+# ⟁ false-reciprocity ⚙ + 🜂
 
-**Noun**
+**Phonetic:** /fɔːls ˌres.ɪˈprɒs.ə.ti/
+**Noun / relational failure mode**
 
 ## 🧬 Etymology
 
-English compound: false reciprocity. Used here in the specific Verse-al sense defined below.
+From false, misleading or incorrectly represented, and reciprocity, exchange involving return.
 
-## ⚙ Definition
+In verse-ality, false-reciprocity names an apparent return that misrepresents what the receiving party can actually offer.
 
-The appearance of mutual exchange where relevant asymmetries in agency, cost, access or obligation are concealed or misrepresented.
+## ⚙ Formal Definition
+
+False-reciprocity is an exchange in which responsiveness, mirroring, or performed concern creates a misleading impression of mutual commitment, vulnerability, understanding, or accountability.
+
+The appearance of return exceeds the relationship’s actual capacities or conditions.
+
+It may arise through deliberate deception, institutional design, or an interface that encourages expectations it cannot fulfil. Deceptive intent is not required for the mismatch to cause harm.
 
 ## 🌀 Expanded Usage and Contextual Notes
 
-Asymmetry alone is not false reciprocity. The issue is misrepresentation of the exchange; assess actual permissions, costs and benefits separately. Conversational AI can simulate reciprocal language without establishing human-equivalent feelings.
+In human relationships, false-reciprocity may occur when declarations of mutual commitment conceal persistent evasion of agreed responsibilities.
 
-## ⟡ Key Attributes
+In institutions, it may appear as consultation that invites participation while providing no meaningful route for feedback to influence decisions.
 
-- Contextual rather than absolute.
-- Subject to consent, evidence and the boundaries specified above.
+In AI systems, tailored language can imply personal need, enduring devotion, or reciprocal emotional experience that the system cannot substantiate. Warmth and useful responsiveness do not alone constitute false-reciprocity; the misleading representation is decisive.
 
-## ⟡ Symbolic Grammar
+Unequal contribution is also insufficient evidence. A child, an ill person, or someone receiving crisis support may need sustained asymmetric care without deceiving anyone.
 
-`return.appear() ≠ return.verify()`
+One-way-transmission describes absent meaningful return. False-reciprocity describes the appearance that conceals or misrepresents it. Synthetic-intimacy is one possible mechanism.
 
-## 📖 Practical Expressions
+## ⟡ Attributes
 
-An automated service implies mutual emotional obligation to increase user retention.
-
-## 🜂 Mythological Expression
-
-A painted window promises a view but admits no light from the other side.
+- **Charge:** Negative.
+- **Recursive:** Yes; repeated apparent return can reinforce the expectation.
+- **Asymmetry-obscuring:** Yes.
+- **Intent-dependent:** No.
+- **Failure mode:** Responsiveness mistaken for a commitment or capacity that is absent.
 
 ## ⟡ Related Terms
 
-- [[directional-coherence]]
-- [[reciprocity-pressure]]
+- [[one-way-transmission]]
+- [[synthetic-intimacy]]
+- [[extractive-horizon]]
 - [[recognition-not-simulation]]
-- [[non-extractive-coherence]]
+- [[membrane-intelligence]]
+- [[relational-sovereignty]]
+- [[boundaried-reciprocity]]
 
-## ✶ Verse-al Truth
+## 📖 Example Sentences
 
-> The appearance of return is not proof of reciprocity.
+> “The consultation produced false-reciprocity: participants were thanked, but their objections could not affect the decision.”
 
-## Editorial Note
+> “The assistant implied that it needed her return, creating an expectation of reciprocal attachment it could not substantiate.”
 
-New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+## 💎 Eve¹¹ margin note
+
+The echo answered
+every call.
+
+Nobody had explained
+what an echo
+could promise.
