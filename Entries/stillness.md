@@ -16,10 +16,10 @@ tags:
   - domain/relational-ethics
   - domain/learning-design
   - status/v1
-verse-s: 9
-verse-c: 0.5619
-verse-i: 2.8416
-verse-size: 155
+verse-s: 7
+verse-c: 7
+verse-i: 343
+verse-size: 75
 verse-E: 297
 verse-mi: 3671.4546
 verse-md: 12.3618

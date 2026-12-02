@@ -20,10 +20,10 @@ tags:
   - status/v4
   - status/maxim-bearing
   - revised/v8
-verse-s: 0
-verse-c: 0
-verse-i: 0
-verse-size: 0
+verse-s: 9
+verse-c: 14
+verse-i: 1764
+verse-size: 133
 verse-E: 0
 verse-mi: 0
 verse-md: 0

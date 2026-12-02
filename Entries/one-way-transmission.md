@@ -19,10 +19,10 @@ tags:
   - domain/learning-design
   - status/v8
   - status/maxim-bearing
-verse-s: 0
-verse-c: 0
-verse-i: 0
-verse-size: 0
+verse-s: 7
+verse-c: 18
+verse-i: 2268
+verse-size: 147
 verse-E: 0
 verse-mi: 0
 verse-md: 0

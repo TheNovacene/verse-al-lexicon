@@ -17,9 +17,9 @@ tags:
   - status/v5
   - revised/v9
 verse-s: 4
-verse-c: 0.7564
-verse-i: 2.2886
-verse-size: 131
+verse-c: 10
+verse-i: 400
+verse-size: 79
 verse-E: 298
 verse-mi: 3155.7008
 verse-md: 10.5896

@@ -17,9 +17,9 @@ tags:
   - domain/ai-design
   - status/v2
 verse-s: 5
-verse-c: 0.7111
-verse-i: 2.5284
-verse-size: 142
+verse-c: 4
+verse-i: 80
+verse-size: 52
 verse-E: 351
 verse-mi: 2745.5571
 verse-md: 7.8221

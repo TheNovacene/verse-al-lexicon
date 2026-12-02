@@ -17,10 +17,10 @@ tags:
   - domain/relational-ethics
   - domain/governance
   - status/v5
-verse-s: 10
-verse-c: 0.4338
-verse-i: 1.8822
-verse-size: 113
+verse-s: 5
+verse-c: 9
+verse-i: 405
+verse-size: 79
 verse-E: 473
 verse-mi: 5540.0598
 verse-md: 11.7126

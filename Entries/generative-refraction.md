@@ -33,10 +33,10 @@ tags:
 - domain/governance
 - status/v9
 - status/new-editorial-draft
-verse-s: 0
-verse-c: 0
-verse-i: 0
-verse-size: 0
+verse-s: 3
+verse-c: 4
+verse-i: 48
+verse-size: 47
 verse-E: 0
 verse-mi: 0
 verse-md: 0

@@ -19,9 +19,9 @@ tags:
   - domain/learning-design
   - status/v5
 verse-s: 5
-verse-c: 0.4561
-verse-i: 1.0403
-verse-size: 76
+verse-c: 12
+verse-i: 720
+verse-size: 96
 verse-E: 270
 verse-mi: 2462.94
 verse-md: 9.122

@@ -17,10 +17,10 @@ tags:
   - domain/ai-design
   - domain/agent-safety
   - status/v5
-verse-s: 6
-verse-c: 0.5905
-verse-i: 2.092
-verse-size: 122
+verse-s: 8
+verse-c: 6
+verse-i: 288
+verse-size: 72
 verse-E: 263
 verse-mi: 2484.824
 verse-md: 9.448

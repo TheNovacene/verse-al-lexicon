@@ -17,10 +17,10 @@ tags:
   - domain/learning-design
   - domain/ai-design
   - status/v9
-verse-s: 0
-verse-c: 0
-verse-i: 0
-verse-size: 0
+verse-s: 4
+verse-c: 6
+verse-i: 144
+verse-size: 59
 verse-E: 0
 verse-mi: 0
 verse-md: 0

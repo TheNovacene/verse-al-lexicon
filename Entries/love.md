@@ -18,10 +18,10 @@ tags:
   - domain/ai-design
   - status/v5
   - status/foundational
-verse-s: 12
-verse-c: 0.4971
-verse-i: 2.965
-verse-size: 161
+verse-s: 3
+verse-c: 7
+verse-i: 147
+verse-size: 60
 verse-E: 226
 verse-mi: 2246.892
 verse-md: 9.942

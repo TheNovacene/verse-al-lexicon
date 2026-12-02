@@ -17,10 +17,10 @@ tags:
   - domain/learning-design
   - domain/agent-safety
   - status/v1
-verse-s: 17
-verse-c: 0.5761
-verse-i: 5.6419
-verse-size: 279
+verse-s: 9
+verse-c: 4
+verse-i: 144
+verse-size: 59
 verse-E: 357
 verse-mi: 5141.6925
 verse-md: 14.4025

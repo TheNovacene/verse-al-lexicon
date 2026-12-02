@@ -19,8 +19,8 @@ tags:
   - status/v5
   - status/maxim-bearing
 verse-s: 0
-verse-c: 0.7333
-verse-i: 0.0
+verse-c: 4
+verse-i: 0
 verse-size: 30
 verse-E: 189
 verse-mi: 970.1559

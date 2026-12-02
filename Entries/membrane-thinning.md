@@ -19,10 +19,10 @@ tags:
   - domain/mystical-traditions
   - domain/neuroscience
   - status/v6
-verse-s: 13
-verse-c: 0.5755
-verse-i: 4.3056
-verse-size: 220
+verse-s: 14
+verse-c: 15
+verse-i: 3150
+verse-size: 168
 verse-E: 812
 verse-mi: 13084.568
 verse-md: 16.114

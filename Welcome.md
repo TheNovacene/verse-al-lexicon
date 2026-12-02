@@ -17,6 +17,7 @@ This vault holds the entries of the Verse-al Lexicon — definitions, glyphs, an
 - **[[By Dimension]]** — entries grouped by epistemic register: ⚙ mechanic, 🜂 poetic, ✶ speculative.
 - **[[By Domain]]** — entries grouped by the domain they speak to: agent safety, relational ethics, learning design, governance, ai design.
 - **[[Maxims]]** — the verse-al maxims field guide.
+- **[[By Mass and Charge]]** — every entry with how often it is cited and how many entries it reaches for.
 
 ## Foundational notes
 

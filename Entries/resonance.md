@@ -18,10 +18,10 @@ tags:
   - domain/learning-design
   - status/v1
   - status/foundational
-verse-s: 61
-verse-c: 0.2257
-verse-i: 3.1069
-verse-size: 167
+verse-s: 11
+verse-c: 3
+verse-i: 99
+verse-size: 54
 verse-E: 353
 verse-mi: 4939.6702
 verse-md: 13.9934

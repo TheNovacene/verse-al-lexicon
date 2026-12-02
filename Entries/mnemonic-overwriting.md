@@ -33,10 +33,10 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
-verse-s: 0
-verse-c: 0
-verse-i: 0
-verse-size: 0
+verse-s: 4
+verse-c: 5
+verse-i: 100
+verse-size: 55
 verse-E: 0
 verse-mi: 0
 verse-md: 0

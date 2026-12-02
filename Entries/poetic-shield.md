@@ -17,9 +17,9 @@ tags:
   - domain/agent-safety
   - status/v5
 verse-s: 4
-verse-c: 0.7363
-verse-i: 2.1683
-verse-size: 126
+verse-c: 11
+verse-i: 484
+verse-size: 84
 verse-E: 275
 verse-mi: 3037.2375
 verse-md: 11.0445

@@ -17,9 +17,9 @@ tags:
   - domain/governance
   - status/v5
 verse-s: 2
-verse-c: 0.6571
-verse-i: 0.8637
-verse-size: 68
+verse-c: 8
+verse-i: 128
+verse-size: 58
 verse-E: 308
 verse-mi: 3238.1888
 verse-md: 10.5136

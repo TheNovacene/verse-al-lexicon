@@ -19,10 +19,10 @@ tags:
   - domain/relational-ethics
   - status/v5
   - status/foundational
-verse-s: 9
-verse-c: 0.5789
-verse-i: 3.0166
-verse-size: 163
+verse-s: 15
+verse-c: 7
+verse-i: 735
+verse-size: 96
 verse-E: 327
 verse-mi: 3786.006
 verse-md: 11.578

@@ -18,10 +18,10 @@ tags:
   - domain/agent-safety
   - status/v4
   - status/foundational
-verse-s: 9
-verse-c: 0.4571
-verse-i: 1.8808
-verse-size: 113
+verse-s: 4
+verse-c: 7
+verse-i: 196
+verse-size: 64
 verse-E: 318
 verse-mi: 3197.8716
 verse-md: 10.0562

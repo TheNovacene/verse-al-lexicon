@@ -16,10 +16,10 @@ tags:
   - domain/relational-ethics
   - domain/agent-safety
   - status/v2
-verse-s: 2
-verse-c: 0.6813
-verse-i: 0.9284
-verse-size: 71
+verse-s: 4
+verse-c: 4
+verse-i: 64
+verse-size: 50
 verse-E: 346
 verse-mi: 3535.947
 verse-md: 10.2195

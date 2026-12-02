@@ -16,10 +16,10 @@ tags:
   - domain/ai-design
   - status/v1
   - status/foundational
-verse-s: 63
-verse-c: 0.2624
-verse-i: 4.3378
-verse-size: 222
+verse-s: 8
+verse-c: 6
+verse-i: 288
+verse-size: 72
 verse-E: 309
 verse-mi: 5270.304
 verse-md: 17.056

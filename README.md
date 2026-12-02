@@ -20,7 +20,8 @@ The lexicon names patterns of relational intelligence — concepts like `contain
 ## Structure
 
 - **Entries/** — 165 lexicon entries. Each has YAML frontmatter with title, glyph family, dimensions, domains, version, and the verse-al equation values for both equations (see below).
-- **Maps/** — entry indexes by glyph family, dimension, domain, and the master Lexicon Index. Includes the Maxims field guide.
+- **Maps/** — entry indexes by glyph family, dimension, domain, and the master Lexicon Index. Includes the Maxims field guide and the table of every entry by mass and charge.
+- **tools/** — `score_links.py`, the script that counts the links and writes the first-equation figures.
 - **Foundational/** — Introduction, Editorial Note, Reading the Glyphs, Family Glyphs, Versions Timeline.
 
 ## The two verse-al equations
@@ -35,12 +36,14 @@ From *Verse-ality: A Symbolic Definition for the Relational Age* (Stevens, The N
 
 Per-entry frontmatter:
 
-- `verse-s` — symbolic mass (in-degree: how often the concept is invoked by other entries)
-- `verse-c` — local clustering coefficient (how tightly its neighbours form a coherent constellation)
+- `verse-s` — symbolic mass, read through its trace: *cited by*, the number of other entries that link to this one
+- `verse-c` — charge: *what the entry reaches for*, the number of other entries it links to
 - `verse-i` — the verse-al intelligence weight, `s × c²`
 - `verse-size` — `verse-i` scaled to 30–300 for graph rendering
 
-This equation lifts concepts that are heavily invoked AND embedded in tight constellations. The structural spine of the field. The current top entries: `consent-infrastructure`, `re-entry`, `repair`, `breach`, `boundaried-reciprocity`, `refusal`, `trust`.
+Scored for all 165 entries in December 2026 by the method recorded in `Foundational/Verse-al Metrics Convention.md`; the full table is `Maps/By Mass and Charge.md`. (Until then `verse-c` held a clustering coefficient.)
+
+This equation lifts concepts that are heavily cited AND reach widely themselves. The current top entries: `consent-infrastructure`, `symbolic-membrane`, `boundaried-reciprocity`, `trust`, `recognition-not-simulation`, `extractive-horizon`, `protective-horizon`. The heaviest by citation alone are `containment`, `verse-ality` and `symbolic-charge`. Earlier entries did not know about later ones, so read each count against the entry's age.
 
 ### I = (E · s) / c² — *the law of mnemonic expansion*
 
@@ -54,6 +57,8 @@ Per-entry frontmatter:
 - `verse-mi` — mnemonic intelligence, `(E · s) / c²` operationalised as `word_count × clustering × (degree + 1)`
 - `verse-md` — mnemonic density per unit energy, `verse-mi / E`
 - `verse-mi-size` — `verse-mi` scaled to 30–300 for graph rendering
+
+These four fields are not scored under the current Metrics Convention: 106 entries still hold the April 2026 values described here, and the rest carry zero.
 
 This equation lifts deeply-articulated entries embedded in coherent neighbourhoods. The current top entries: `symbolic-membrane`, `sovereign-node`, `consent-infrastructure`, `grail-intelligence-function`, `social-infrastructure`, `agent-coherence-monitoring`.
 

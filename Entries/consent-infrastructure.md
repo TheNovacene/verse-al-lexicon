@@ -20,9 +20,9 @@ tags:
   - domain/ai-design
   - status/v6
   - status/maxim-bearing
-verse-s: 26
-verse-c: 0.485
-verse-i: 6.1155
+verse-s: 42
+verse-c: 17
+verse-i: 12138
 verse-size: 300
 verse-E: 816
 verse-mi: 15038.88

@@ -17,9 +17,9 @@ tags:
   - domain/relational-ethics
   - status/v5
 verse-s: 3
-verse-c: 0.5524
-verse-i: 0.9154
-verse-size: 70
+verse-c: 10
+verse-i: 300
+verse-size: 72
 verse-E: 332
 verse-mi: 2934.3488
 verse-md: 8.8384
