@@ -36,12 +36,13 @@ The script is `tools/score_links.py` (Python 3, standard library only). It write
 - **They describe how the lexicon is wired by its authors.** They are not reader uptake, and they are not evidence of intelligence in any system.
 - **Cited-by is the orbit, not the mass.** The Lexicon defines [[symbolic-mass]] as "invisible to metrics, but tangible in effect". The count is the trace mass leaves: who is held in orbit.
 - **Charge follows length.** An entry reaches for more when it says more: at scoring, links out tracked word count closely (correlation about 0.9).
-- **Earlier entries did not know about later ones.** An entry can only reach for what existed when it was written, and can only be cited by what came with it or after it. At scoring, 624 links ran from a later release to an earlier one, 596 stayed within a release, and 113 ran forwards, from earlier entries revised later. So mass favours the early terms and charge is bounded by an entry's moment. [[By Mass and Charge]] gives each entry's two horizons, how many entries could cite it and how many it could reach, so a count can be read against them.
+- **Earlier entries did not know about later ones.** An entry can only reach for what existed when it was written, and can only be cited by what came with it or after it. At the 2 December scoring, 624 links ran from a later release to an earlier one, 596 stayed within a release, and 113 ran forwards, from earlier entries revised later. So mass favours the early terms and charge is bounded by an entry's moment. [[By Mass and Charge]] gives each entry's two horizons, how many entries could cite it and how many it could reach, so a count can be read against them.
 - **Zero is now a count.** In these four fields a zero means never cited, or reaching for nothing. It no longer means unscored.
 
 ### Record of scoring
 
 - 2 December 2026, on the v9 lexicon: 165 entries, 1,333 counted links. Thirteen entries were cited by none; every entry reached for at least three others.
+- 17 December 2026, on the v10 lexicon: 205 entries, 1,510 counted links. Thirteen entries were cited by none; every entry reached for at least three others.
 
 ## The second equation, I = (E · s) / c² (not scored)
 
@@ -61,10 +62,10 @@ These fields are to be populated only through the measurement programme set out 
 
 ### State of these four fields
 
-They have not been scored under this convention. In 106 entries they still hold values computed in April 2026 by an earlier mapping (word count for E; words × clustering × (connections + 1) for `verse-mi`; `verse-mi` ÷ E for `verse-md`). The other 59 entries carry zero, which here still means unscored. The April values are kept as found and are not produced by any method recorded in this note.
+They have not been scored under this convention. In 106 entries they still hold values computed in April 2026 by an earlier mapping (word count for E; words × clustering × (connections + 1) for `verse-mi`; `verse-mi` ÷ E for `verse-md`). The other 99 entries carry zero, which here still means unscored. The April values are kept as found and are not produced by any method recorded in this note.
 
 ## History
 
 - **April 2026.** All eight fields were first filled for the 113-entry vault: `verse-s` as the number of other entries invoking a term (the values match a count of entries naming it in their text, linked or not), `verse-c` as the local clustering coefficient, `verse-i` as s × c², with the second-equation mapping described above.
 - **August 2026.** This convention was adopted, following publication of the Law's second edition. It reserved the fields for the Law's definitions and declared them unscored. The April values were not cleared.
-- **December 2026.** The first-equation method above was adopted. `verse-s`, `verse-c`, `verse-i` and `verse-size` were rescored for all 165 entries, replacing the April values in those four fields.
+- **December 2026.** The first-equation method above was adopted. `verse-s`, `verse-c`, `verse-i` and `verse-size` were rescored for all 165 entries, replacing the April values in those four fields. On the v10 release (17 December) they were rescored for all 205 entries by the same method.

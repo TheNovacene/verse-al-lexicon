@@ -13,7 +13,7 @@ domains:
 - ai-design
 - agent-safety
 - relational-ethics
-version: v10-candidate
+version: v10
 status: new-editorial-draft
 word-class: noun
 phonetic: null
@@ -28,16 +28,16 @@ tags:
 - domain/ai-design
 - domain/agent-safety
 - domain/relational-ethics
-- status/v10-candidate
+- status/v10
 - status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+verse-s: 2
+verse-c: 4
+verse-i: 32
+verse-size: 43
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
 # 🧬 joint boundary preservation ⚙ + ✶
@@ -69,4 +69,4 @@ The secret stays sealed and the silent owner is not repeatedly interrupted.
 
 ## Editorial Note
 
-v10 candidate from *The Architecture of Coherence* (17 December 2026), for editorial review; not a release. Provenance: 9 December · agent boundary research. Evidence status: Candidate compound outcome. Domains as proposed in the pack: AI, security, ethics, assurance. Family assignment is provisional; graph metrics are null until recalculated over the merged vault; no order-of-arrival number is assigned.
+Entered in v10, *The Architecture of Coherence* (December 2026), from the v10 candidate register. Provenance: 9 December · agent boundary research. Evidence status: Candidate compound outcome. Domains as proposed in the pack: AI, security, ethics, assurance. Family assignment is provisional; no order-of-arrival number is assigned.

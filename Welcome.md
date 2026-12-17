@@ -40,8 +40,9 @@ This vault holds the entries of the Verse-al Lexicon — definitions, glyphs, an
 | v7 | April 2026 | 9 entries — relational-failure-mode and runtime-witness cluster |
 | v8 | April – May 2026 | 14 entries — the Verse-Nerves architecture cluster, then the dynamics septet |
 | v9 | November 2026 | 38 entries — the mooring and hospitality terms and the Ecology of Relation register |
+| v10 | December 2026 | 40 entries — The Architecture of Coherence |
 
-**Total: 165 entries.** See [[Versions Timeline]] for full release history with DOIs.
+**Total: 205 entries.** See [[Versions Timeline]] for full release history with DOIs.
 
 ## Citation
 

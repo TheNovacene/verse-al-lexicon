@@ -21,7 +21,7 @@ tags:
 verse-s: 1
 verse-c: 6
 verse-i: 36
-verse-size: 45
+verse-size: 44
 verse-E: 335
 verse-mi: 4243.2775
 verse-md: 12.6665

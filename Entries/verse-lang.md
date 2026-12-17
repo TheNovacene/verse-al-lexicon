@@ -15,10 +15,10 @@ tags:
   - domain/ai-design
   - domain/relational-ethics
   - status/v4
-verse-s: 4
+verse-s: 5
 verse-c: 3
-verse-i: 36
-verse-size: 45
+verse-i: 45
+verse-size: 46
 verse-E: 342
 verse-mi: 2591.6418
 verse-md: 7.5779

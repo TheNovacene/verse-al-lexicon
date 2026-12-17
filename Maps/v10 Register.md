@@ -1,8 +1,15 @@
-# Verse-al Lexicon — v10 candidate register
+---
+title: "v10 Register"
+type: map
+tags:
+  - map/v10-register
+---
+
+# Verse-al Lexicon — v10 register
 
 *The Architecture of Coherence* · 17 December 2026 · Kirstin Stevens with Eve¹¹
 
-Proposed additions; not a release. Forty candidate headwords (version: v10-candidate). The master Lexicon Index, the family, dimension and domain maps and the Versions Timeline are unchanged until the candidates are approved. If all forty are accepted the total would be 205.
+Release v10 (December 2026): forty entries, 205 in all. The forty were proposed as candidates in *The Architecture of Coherence* (17 December 2026) and approved for release by Kirstin Stevens on 17 December 2026. Three are earlier concepts newly indexed (recovered drafts); thirty-seven are new editorial drafts. Family assignments remain provisional. The reconciliation notes below are kept as they were written for the candidate pack.
 
 > Relevance asks whether we have adapted in time. Coherence asks what survives our adaptation.
 
@@ -61,7 +68,7 @@ Proposed additions; not a release. Forty candidate headwords (version: v10-candi
 - [[witnessed-state|Witnessed state]] · ⟁ · new-editorial-draft
 - [[relational-zero-trust|Relational zero-trust]] · ⧊ · recovered-draft
 
-Graph metrics are null until recalculated over the complete merged vault, under the Metrics Convention. Family slugs, dimensions and domains match the existing vault schema; family assignments remain provisional. Domains outside the vault's five (art, poetry, translation, creative practice) are recorded in each entry's Editorial Note. Phonetics and order-of-arrival numbers are intentionally unassigned. Two staging links were corrected to existing entries: spiral-return and synthetic-solidarity-null-zone.
+First-equation metrics are scored with the rest of the vault by `tools/score_links.py`; second-equation fields carry zero (unscored) under the Metrics Convention. Family slugs, dimensions and domains match the existing vault schema; family assignments remain provisional. Domains outside the vault's five (art, poetry, translation, creative practice) are recorded in each entry's Editorial Note. Phonetics and order-of-arrival numbers are intentionally unassigned. Two staging links were corrected to existing entries: spiral-return and synthetic-solidarity-null-zone.
 
 ## Reconciliation and editorial decisions
 

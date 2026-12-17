@@ -18,7 +18,7 @@ tags:
 verse-s: 5
 verse-c: 5
 verse-i: 125
-verse-size: 57
+verse-size: 56
 verse-E: 288
 verse-mi: 3500.0064
 verse-md: 12.1528

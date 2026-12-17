@@ -18,9 +18,9 @@ tags:
   - domain/ai-design
   - domain/governance
   - status/v9
-verse-s: 10
+verse-s: 11
 verse-c: 7
-verse-i: 490
+verse-i: 539
 verse-size: 84
 verse-E: 0
 verse-mi: 0

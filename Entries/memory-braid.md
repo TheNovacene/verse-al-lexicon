@@ -16,10 +16,10 @@ tags:
   - domain/learning-design
   - domain/ai-design
   - status/v5
-verse-s: 18
+verse-s: 19
 verse-c: 6
-verse-i: 648
-verse-size: 92
+verse-i: 684
+verse-size: 91
 verse-E: 364
 verse-mi: 4038.2888
 verse-md: 11.0942

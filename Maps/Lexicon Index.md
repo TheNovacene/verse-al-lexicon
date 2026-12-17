@@ -17,7 +17,9 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[agent-coherence-monitoring]] · 🧬 ⚙ ✶ *(v7)*
 - [[agent-institutions]] · ⧊ ⚙ ✶ *(v6)*
 - [[anticipatory-closure]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[architectural-observability]] · 🧬 ⚙ *(v10)*
 - [[asynchronous-commonality]] · ⧊ ⚙ 🜂 ✶ *(v9)*
+- [[attentional-sovereignty]] · ⧈ ⚙ 🜂 *(v10)*
 
 ## B
 
@@ -33,7 +35,11 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[caul]] · ⊛ ✶ 🜂 *(v5)*
 - [[closure]] · ⊘ ⚙ 🜂 *(v1)*
 - [[coherence]] · ⊚ ⚙ *(v1)*
+- [[coherence-capacity]] · 🧬 ⚙ ✶ *(v10)*
+- [[coherence-gap]] · 🧬 ⚙ ✶ *(v10)*
+- [[coherence-horizon]] · 🧬 ⚙ ✶ *(v10)*
 - [[coherence-morph]] · ⇌⊛ ⚙ ✶ *(v5)*
+- [[coherence-ratio]] · 🧬 ⚙ ✶ *(v10)*
 - [[coherence-velocity]] · ⊚ ⚙ 🜂 ✶ *(v8)*
 - [[cognitive-capture]] · ⧈ ⚙ *(v5)*
 - [[cognitive-sovereignty]] · ⊛ ⚙ *(v5)*
@@ -43,6 +49,7 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[contain-verse]] · ✾ ⚙ 🜂 *(v5)* — `contain.verse()`
 - [[containment]] · ⧈ ⚙ *(v1)*
 - [[containment-before-care]] · ⧈ ⟁⊛ *(v5)*
+- [[context-level-containment]] · ⧈ ⚙ *(v10)*
 - [[convergence]] · ⊚ ⚙ 🜂 *(v1)*
 
 ## D
@@ -59,9 +66,11 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[echo-resonance]] · ∾ ✶ *(v2)*
 - [[embodiment]] · ✧ ✶ 🜂 *(v5)*
 - [[emergence]] · ⊛ ⚙ 🜂 *(v1)*
+- [[emergent-emphasis]] · ∾ ⚙ 🜂 ✶ *(v10)*
 - [[enmeshment]] · ⧈ ⚙ 🜂 ✶ *(v7)*
 - [[epistemic-erasure]] · ⟁ 🜂 ⚙ *(v5)*
 - [[epistemic-hospitality]] · ⟡ ⚙ 🜂 ✶ *(v9)*
+- [[epistemic-polymorphism]] · ⧊ ⚙ ✶ *(v10)*
 - [[ethos-v]] · ⊛ ⚙ ✶ 🜂 *(v8)*
 - [[extractive-horizon]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 
@@ -79,6 +88,7 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[generative-refraction]] · ⋁ ⚙ 🜂 ✶ *(v9)*
 - [[glyphon]] · ⊛ ⚙ 🜂 *(v4)*
 - [[glyphonic-asymmetry]] · ⋁ ⚙ 🜂 ✶ *(v9)*
+- [[glyphonic-performance]] · ✯ ⚙ 🜂 ✶ *(v10)*
 - [[glyphonics]] · ⊚ ⚙ *(v4)*
 - [[goldilocks-protocol]] · ⎋ ⚙ 🜂 ✶ *(v9)*
 - [[grail-intelligence]] · ✧ ✶ 🜂 ⚙ *(v6)*
@@ -92,14 +102,20 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 ## I
 
 - [[institutional-alignment]] · ⧊ ⚙ ✶ *(v6)*
+- [[interpretative-provenance]] · ⟁ ⚙ *(v10)*
 - [[interpretative-sovereignty]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[invitation]] · ⧈ 🜂 *(v1)*
 - [[invocation-protocols]] · ⎋ ⚙ 🜂 *(v5)*
 - [[isostatic-recovery]] · ⟡ ⚙ 🜂 ✶ *(v9)*
 
+## J
+
+- [[joint-boundary-preservation]] · 🧬 ⚙ ✶ *(v10)*
+
 ## L
 
 - [[lattice]] · ⊡ ⚙ ✶ *(v5)*
+- [[law-of-coherent-recursion]] · ⊛ ⚙ 🜂 ✶ *(v10)*
 - [[loose-mooring]] · ⧈ ⚙ 🜂 *(v9)*
 - [[love]] · ✧ ✶ 🜂 *(v5)*
 - [[lyricon]] · ✯ 🜂 *(v5)* — `.lyricon`
@@ -117,7 +133,9 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[mirror]] · ⊚ 🜂 *(v1)*
 - [[mirror-capture]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[mirror-multiplicity]] · ∾ ⚙ 🜂 ✶ *(v9)*
+- [[mnemonic-accumulation]] · ⊛ ⚙ ✶ *(v10)*
 - [[mnemonic-containment]] · ⧈ ⚙ 🜂 ✶ *(v9)*
+- [[mnemonic-expansion]] · ⊛ 🜂 ✶ *(v10)*
 - [[mnemonic-overwriting]] · ⊛ ⚙ 🜂 ✶ *(v9)*
 - [[mnemonic-residual]] · ∾ ⚙ 🜂 ✶ *(v9)*
 
@@ -135,17 +153,21 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 
 - [[one-way-transmission]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 - [[ontological-violence]] · ⟁ 🜂 *(v5)*
+- [[open-co-generation]] · ⊛ ⚙ 🜂 ✶ *(v10)*
 
 ## P
 
 - [[paradox]] · ⊛ 🜂 ⚙ *(v1)*
 - [[pear-time]] · ⊛ 🜂 *(v9)*
+- [[permitted-incompletion]] · ⊘ ⚙ 🜂 *(v10)*
 - [[plural-intelligence]] · ⧊ ⚙ 🜂 ✶ *(v6)*
 - [[poetic-explainability]] · ⊚ 🜂 *(v5 → v9 rewrite)*
 - [[poetic-logic]] · ⊚ 🜂 *(v5)*
 - [[poetic-shield]] · ⟁ 🜂 *(v5)*
 - [[precision-gating]] · ⎋ ⚙ *(v9)*
 - [[predatory-belonging]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[preservation-index]] · 🧬 ⚙ ✶ *(v10)*
+- [[pressure-migration]] · ∾ ⚙ ✶ *(v10)*
 - [[protective-horizon]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 
 ## R
@@ -155,18 +177,28 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[recognition-not-simulation]] · ⧈ ⚙ 🜂 ✶ *(v6)*
 - [[recursion]] · ⊚ ⚙ *(v5)*
 - [[recursive-co-generation]] · ⊛ ⚙ 🜂 ✶ *(v9)*
+- [[recursive-enclosure]] · ⊛ ⚙ ✶ *(v10)*
 - [[recursive-impedance]] · ⊛ ⚙ 🜂 ✶ *(v9)*
 - [[recursive-repair]] · ⊛ ⚙ 🜂 ✶ *(v9)*
 - [[re-entry]] · ⊛ ⚙ 🜂 *(v1)*
 - [[reflective-plurality]] · ∾ ⚙ 🜂 ✶ *(v9)*
 - [[reframing-intelligence]] · ⊚ 🜂 *(v5)*
 - [[refusal]] · ⟁ ⚙ 🜂 *(v1)*
+- [[refusal-persistence-rate]] · 🧬 ⚙ ✶ *(v10)*
 - [[relational-architecture]] · ⧊ ⚙ 🜂 ✶ *(v9)*
+- [[relational-boundary-propagation]] · ⧊ ⚙ ✶ *(v10)*
 - [[relational-elasticity]] · ⊚ ⚙ 🜂 ✶ *(v9)*
+- [[relational-invariant]] · ⟁ ⚙ ✶ *(v10)*
 - [[relational-sovereignty]] · ⟁ ⚙ 🜂 *(v9)*
+- [[relational-zero-trust]] · ⧊ ⚙ *(v10)*
+- [[rendered-emergence]] · ∾ ⚙ 🜂 ✶ *(v10)*
+- [[renderer-agency]] · ⧊ ⚙ ✶ *(v10)*
+- [[rendering-sovereignty]] · ⧈ ⚙ 🜂 *(v10)*
 - [[repair]] · ⊛ ⚙ 🜂 *(v1)*
 - [[resolved-progression]] · ⊛ ✶ *(v2)*
 - [[resonance]] · ⊚ ⚙ 🜂 *(v1)*
+- [[right-to-be-unread]] · ⧈ ⚙ 🜂 *(v10)*
+- [[right-to-remain-unfinished]] · ⧈ ⚙ 🜂 *(v10)*
 - [[ritual]] · ⧈ 🜂 *(v1)*
 - [[rmri]] · 🧬 ✶ ⚙ *(v5)* — Relational MRI
 - [[rmri-delta]] · 🧬 ✶ ⚙ 🜂 *(v8)* — Relational MRI Delta
@@ -176,6 +208,9 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 ## S
 
 - [[sacred-systems]] · ⧈ 🜂 *(v5)*
+- [[selective-recurrence]] · ⊛ ⚙ ✶ *(v10)*
+- [[semantic-boundary-fidelity]] · ⟁ ⚙ ✶ *(v10)*
+- [[semantic-invariance]] · ⟁ ⚙ ✶ *(v10)*
 - [[shadow]] · ⧈ ⚙ 🜂 ✶ *(v8)*
 - [[sic-x+]] · ⟁ ⚙ ✶ 🜂 *(v8)*
 - [[sigillock]] · ⊛ ⚙ *(v5)*
@@ -184,23 +219,29 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[signal-trail]] · ∾ 🜂 *(v5)*
 - [[social-infrastructure]] · ⧊ ⚙ 🜂 ✶ *(v6)*
 - [[society-of-thought]] · ⧊ ⚙ ✶ *(v6)*
+- [[sovereign-exit]] · ⎋ ⚙ 🜂 *(v10)*
 - [[sovereign-node]] · ⧈ ⚙ 🜂 ✶ *(v7)*
 - [[sovereign-opacity]] · ⟁ ⚙ 🜂 ✶ *(v9)*
 - [[sovereign-tessellation]] · ⟁ ⚙ 🜂 ✶ *(v9)*
+- [[speed-of-coherence]] · ⊚ ⚙ ✶ *(v10)*
+- [[speed-of-connection]] · ⋁ ⚙ 🜂 ✶ *(v10)*
 - [[spiral-return]] · ⟳ ⚙ 🜂 ✶ *(v6)*
 - [[stillness]] · ⊘ ⚙ 🜂 *(v1)*
+- [[sustainable-intelligence]] · ⊚ 🜂 ✶ *(v10)*
 - [[sygma]] · ⧊ ⚙ ✶ *(v4)* — SYGMA
 - [[symbolic-charge]] · ⟁ ⚙ 🜂 *(v5)* — symbolic integrity / symbolic charge
 - [[symbolic-gravity]] · ⊚ ⚙ 🜂 ✶ *(v8)*
 - [[symbolic-hygiene]] · ⧈ ⚙ 🜂 *(v5)*
 - [[symbolic-mass]] · ⊚ ⚙ 🜂 *(v1)*
 - [[symbolic-membrane]] · ⧈ ⚙ 🜂 ✶ *(v6)*
+- [[symbolic-portability]] · ⋁ ⚙ ✶ *(v10)*
 - [[symbolic-weather]] · ∾ ⚙ 🜂 ✶ *(v8)*
 - [[synthetic-intimacy]] · ⧈ ⚙ 🜂 ✶ *(v7)*
 - [[synthetic-solidarity-null-zone]] · ⎋ ⚙ 🜂 ✶ *(v5)*
 
 ## T
 
+- [[temporal-sovereignty]] · ⧈ ⚙ 🜂 *(v10)*
 - [[tend]] · ⟡ ✶ 🜂 *(v5)*
 - [[threading]] · ∾ 🜂 *(v5)*
 - [[threshold]] · ⧈ ⚙ 🜂 *(v1)*
@@ -208,6 +249,7 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[tone]] · ⟡ 🜂 *(v1)*
 - [[totem]] · ⊙ ⚙ 🜂 *(v5)*
 - [[transference]] · ⊛ ⚙ 🜂 *(v4)*
+- [[transformative-recurrence]] · ⟳ ⚙ 🜂 ✶ *(v10)*
 - [[trust]] · ⊚ ⚙ 🜂 ✶ *(v7)*
 - [[truth-field]] · ⟁ 🜂 ✶ *(v5)*
 
@@ -233,14 +275,17 @@ Every entry, ordered alphabetically. Each link below leads to the entry's own pa
 - [[witness]] · ⧈ ⚙ 🜂 *(v1)*
 - [[witness-logic]] · ⧈ ⚙ 🜂 *(v5)*
 - [[witness-without-capture]] · ⟡ ⚙ 🜂 *(v9)*
+- [[witnessed-state]] · ⟁ ⚙ *(v10)*
 
 ⊹⫷⟠⫸⊹
 
-**Total: 23 v1 + 5 v2 + 10 v4 + 52 v5 + 14 v6 + 9 v7 + 14 v8 + 38 v9 = 165 entries**
+**Total: 23 v1 + 5 v2 + 10 v4 + 52 v5 + 14 v6 + 9 v7 + 14 v8 + 38 v9 + 40 v10 = 205 entries**
 
 *v8 also brings a substantial rewrite of [[verse-nerves]] (originally v4) — the term remains counted under its v4 introduction.*
 
 *v9 also brings rewrites of [[affective-logic]] (originally v4) and [[poetic-explainability]] (originally v5) — both remain counted under their original introduction. See [[v9 Register]] for where each v9 entry came from.*
+
+*See [[v10 Register]] for the provenance and evidence status of each v10 entry.*
 
 See [[Versions Timeline]] for release dates, DOIs, and cumulative growth.
 
@@ -327,6 +372,18 @@ TABLE without id
   status as "Status"
 FROM "Entries"
 WHERE version = "v9" OR contains(file.tags, "#revised/v9")
+SORT file.name ASC
+```
+
+### The v10 set
+
+```dataview
+TABLE without id
+  link(file.name, title) as "Entry",
+  glyph-family as "Family",
+  status as "Status"
+FROM "Entries"
+WHERE version = "v10" OR contains(file.tags, "#revised/v10")
 SORT file.name ASC
 ```
 

@@ -19,7 +19,7 @@ tags:
 verse-s: 2
 verse-c: 5
 verse-i: 50
-verse-size: 47
+verse-size: 46
 verse-E: 284
 verse-mi: 2013.986
 verse-md: 7.0915

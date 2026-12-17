@@ -36,7 +36,7 @@ tags:
 verse-s: 6
 verse-c: 6
 verse-i: 216
-verse-size: 66
+verse-size: 64
 verse-E: 0
 verse-mi: 0
 verse-md: 0
