@@ -18,10 +18,11 @@ tags:
   - domain/governance
   - status/v7
   - status/maxim-bearing
+  - revised/v10
 verse-s: 13
-verse-c: 15
-verse-i: 2925
-verse-size: 155
+verse-c: 17
+verse-i: 3757
+verse-size: 172
 verse-E: 915
 verse-mi: 14259.4515
 verse-md: 15.5841
@@ -193,3 +194,9 @@ of its permission.
 - **Performance is not proof of coherence.**
 - **The question is not only what the agent can do, but whether it is still acting within the meaning of its permission.**
 - **Alignment without monitoring becomes aspiration without witness.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links [[architectural-observability]] and [[epistemic-polymorphism]]. The object of institutional observability is the accountable architecture, not a child's interior.

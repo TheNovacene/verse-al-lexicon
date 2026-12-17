@@ -19,10 +19,11 @@ tags:
   - domain/learning-design
   - status/v8
   - status/maxim-bearing
+  - revised/v10
 verse-s: 15
-verse-c: 19
-verse-i: 5415
-verse-size: 200
+verse-c: 21
+verse-i: 6615
+verse-size: 218
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -206,3 +207,9 @@ breaking.
 ## ✦ Core Maxim
 
 > **A Protective Horizon closes the membrane to preserve the possibility of return.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+[[coherence-horizon]] is a distinct proposal: the point at which generation outpaces the receiving system's assurance. Protective success should be linked to non-event evidence, counterfactuals and preservation gates (see [[preservation-index]]). The horizons are not collapsed into one threshold.

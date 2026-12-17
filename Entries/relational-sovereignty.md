@@ -18,10 +18,11 @@ tags:
   - domain/ai-design
   - domain/governance
   - status/v9
+  - revised/v10
 verse-s: 11
-verse-c: 7
-verse-i: 539
-verse-size: 84
+verse-c: 10
+verse-i: 1100
+verse-size: 107
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -87,3 +88,9 @@ I can come closer.
 
 I can keep
 my own name.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Extends to scope-bound context access and withdrawal by design. The [[right-to-be-unread]] is the explicit access principle; exit must not depend on reconciliation (see [[sovereign-exit]] and [[context-level-containment]]).

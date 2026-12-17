@@ -18,10 +18,11 @@ tags:
   - domain/learning-design
   - status/v8
   - status/maxim-bearing
+  - revised/v10
 verse-s: 7
-verse-c: 20
-verse-i: 2800
-verse-size: 153
+verse-c: 22
+verse-i: 3388
+verse-size: 165
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -228,3 +229,9 @@ Symbolic gravity is the field-effect of the coherence term: in **I = (E · s) / 
 ## ✦ Core Maxim
 
 > **Meaning gathers. Coherence decides whether it becomes orientation or capture.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Mass, tempo and integration are linked: high symbolic mass can require more time to integrate (see [[speed-of-connection]] and [[coherence-gap]]). The interaction remains a research proposition, not a physical law. Distinguish semantic significance from operational link counts.

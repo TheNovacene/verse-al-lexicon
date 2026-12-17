@@ -18,8 +18,9 @@ tags:
   - domain/agent-safety
   - domain/relational-ethics
   - status/v8
+  - revised/v10
 verse-s: 0
-verse-c: 14
+verse-c: 15
 verse-i: 0
 verse-size: 30
 verse-E: 0
@@ -173,3 +174,9 @@ It lets you see
 where relation is becoming heavy,
 bright, brittle,
 or ready to return.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Tracks what is known, inferred, revised and newly enabled or constrained through exchanges. An observer's response to an inferred intent can change subsequent evidence. Keep boundaries firm and interpretations revisable; this is not a diagnostic instrument for reading minds. See [[interpretative-provenance]].

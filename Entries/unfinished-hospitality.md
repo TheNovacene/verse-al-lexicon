@@ -16,10 +16,11 @@ tags:
   - domain/relational-ethics
   - domain/learning-design
   - status/v9
+  - revised/v10
 verse-s: 2
-verse-c: 6
-verse-i: 72
-verse-size: 50
+verse-c: 9
+verse-i: 162
+verse-size: 59
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -84,3 +85,9 @@ The chair was ready.
 
 Nobody had yet decided
 what to say.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Cross-links [[permitted-incompletion]], [[temporal-sovereignty]] and the unfinished person ([[right-to-remain-unfinished]]). Pear time keeps its original orchard provenance and its mirror.loop.broken() context.

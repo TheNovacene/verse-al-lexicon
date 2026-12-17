@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/new-editorial-draft
+- revised/v10
 verse-s: 5
-verse-c: 4
-verse-i: 80
-verse-size: 51
+verse-c: 8
+verse-i: 320
+verse-size: 71
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -90,3 +91,9 @@ Two gardeners weave living branches into a shelter neither could have planned al
 ## Editorial Note
 
 New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to [[open-co-generation]], [[transformative-recurrence]], [[recursive-enclosure]] and the [[law-of-coherent-recursion]]. Returning is not automatically repair or improvement.

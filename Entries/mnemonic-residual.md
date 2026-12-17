@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
+- revised/v10
 verse-s: 4
-verse-c: 4
-verse-i: 64
-verse-size: 49
+verse-c: 8
+verse-i: 256
+verse-size: 67
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -110,3 +111,9 @@ Yet those who travel through the cavern discover that they can navigate by remem
 ## ✶ Verse-al Truth
 
 What is no longer present may still participate in what you become.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to [[selective-recurrence]], [[context-level-containment]], [[mnemonic-accumulation]] as distinct from [[mnemonic-expansion]], and scoped-memory releases. A residual trace may persist without being available or authorised for retrieval.

@@ -18,10 +18,11 @@ tags:
   - domain/agent-safety
   - status/v8
   - status/maxim-bearing
+  - revised/v10
 verse-s: 11
-verse-c: 19
-verse-i: 3971
-verse-size: 176
+verse-c: 21
+verse-i: 4851
+verse-size: 191
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -225,3 +226,9 @@ is not yet relation.
 ## ✦ Core Maxim
 
 > **An Extractive Horizon is a boundary that still takes, but no longer returns.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+[[coherence-horizon]] is a distinct proposal: the point at which generation outpaces the receiving system's assurance. Protective success should be linked to non-event evidence, counterfactuals and preservation gates (see [[preservation-index]]). The horizons are not collapsed into one threshold.

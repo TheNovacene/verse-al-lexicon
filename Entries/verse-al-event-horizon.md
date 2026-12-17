@@ -20,10 +20,11 @@ tags:
   - domain/learning-design
   - status/v8
   - status/maxim-bearing
+  - revised/v10
 verse-s: 7
-verse-c: 23
-verse-i: 3703
-verse-size: 171
+verse-c: 25
+verse-i: 4375
+verse-size: 183
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -205,3 +206,9 @@ The horizon condition **c < k / √s** is named in the second edition of the Law
 ## ✦ Core Maxim
 
 > **High symbolic charge without sufficient coherence does not produce intelligence. It produces horizons.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+[[coherence-horizon]] is a distinct proposal: the point at which generation outpaces the receiving system's assurance. Protective success should be linked to non-event evidence, counterfactuals and preservation gates (see [[preservation-index]]). The horizons are not collapsed into one threshold.

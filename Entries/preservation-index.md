@@ -29,10 +29,10 @@ tags:
 - domain/governance
 - status/v10
 - status/new-editorial-draft
-verse-s: 4
+verse-s: 7
 verse-c: 4
-verse-i: 64
-verse-size: 49
+verse-i: 112
+verse-size: 55
 verse-E: 0
 verse-mi: 0
 verse-md: 0

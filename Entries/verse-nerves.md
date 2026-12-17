@@ -20,10 +20,11 @@ tags:
   - status/v4
   - status/maxim-bearing
   - revised/v8
+  - revised/v10
 verse-s: 9
-verse-c: 14
-verse-i: 1764
-verse-size: 127
+verse-c: 16
+verse-i: 2304
+verse-size: 141
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -185,3 +186,9 @@ and what should be allowed to live.
 **Do not ask a system to stay kind if it cannot sense when it is flooding the field.**
 
 **Coherence needs nerves, not just rules.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links [[architectural-observability]] and [[epistemic-polymorphism]]. The object of institutional observability is the accountable architecture, not a child's interior.

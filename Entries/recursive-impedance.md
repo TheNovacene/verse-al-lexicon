@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
+- revised/v10
 verse-s: 7
-verse-c: 5
-verse-i: 175
-verse-size: 61
+verse-c: 9
+verse-i: 567
+verse-size: 85
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -111,3 +112,9 @@ Repair begins when the creature ceases to shout and examines the shape of the we
 ## ✶ Verse-al Truth
 
 Fear can become the architect of the future it fears.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to [[open-co-generation]], [[transformative-recurrence]], [[recursive-enclosure]] and the [[law-of-coherent-recursion]]. Returning is not automatically repair or improvement.

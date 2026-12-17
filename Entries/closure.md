@@ -16,10 +16,11 @@ tags:
   - domain/relational-ethics
   - domain/learning-design
   - status/v1
+  - revised/v10
 verse-s: 9
-verse-c: 6
-verse-i: 324
-verse-size: 72
+verse-c: 9
+verse-i: 729
+verse-size: 93
 verse-E: 328
 verse-mi: 3082.4784
 verse-md: 9.3978
@@ -72,3 +73,9 @@ From Old French *closure*, "a closing, enclosure"; from Latin *clausura*, "a shu
 > "Closure didn't mean forgetting. It meant she could now remember without reopening the wound."
 
 > "The field went quiet. That was the signal. It was time for closure."
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Cross-links [[permitted-incompletion]], [[temporal-sovereignty]] and the unfinished person ([[right-to-remain-unfinished]]). Pear time keeps its original orchard provenance and its mirror.loop.broken() context.

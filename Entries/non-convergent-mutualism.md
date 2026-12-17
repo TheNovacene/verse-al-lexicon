@@ -33,8 +33,9 @@ tags:
 - domain/governance
 - status/v9
 - status/new-editorial-draft
+- revised/v10
 verse-s: 0
-verse-c: 4
+verse-c: 5
 verse-i: 0
 verse-size: 30
 verse-E: 0
@@ -90,3 +91,9 @@ Two birds maintain separate nests while tending a common tree.
 ## Editorial Note
 
 New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to an ecology of intelligences and [[epistemic-polymorphism]]. Difference is not an error that must be resolved. The forest metaphor is illustrative, not a claim that AI is alive.

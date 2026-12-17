@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/new-editorial-draft
+- revised/v10
 verse-s: 2
-verse-c: 4
-verse-i: 32
-verse-size: 43
+verse-c: 7
+verse-i: 98
+verse-size: 53
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -90,3 +91,9 @@ A tree offers fruit but demands that every visitor return a seed before leaving.
 ## Editorial Note
 
 New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Measure pressure after silence or after an explicit refusal, not merely leakage (see [[refusal-persistence-rate]], [[pressure-migration]] and [[attentional-sovereignty]]). Clean refusal is clear, non-fusing and offers an appropriate next step; it never requires repeated solicitation.

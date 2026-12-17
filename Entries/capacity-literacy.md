@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
+- revised/v10
 verse-s: 8
-verse-c: 4
-verse-i: 128
-verse-size: 56
+verse-c: 5
+verse-i: 200
+verse-size: 63
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -121,3 +122,9 @@ The keeper’s wisdom lies not in keeping every flame equally bright, but in ens
 ## ✶ Verse-al Truth
 
 What arrives is not always a measure of what it cost to send.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Recognising what self and others can receive, process, hold and respond to, without moralising finite capacity. Connects to pacing, [[temporal-sovereignty]] and the Weather Within.

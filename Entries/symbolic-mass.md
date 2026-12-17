@@ -18,10 +18,11 @@ tags:
   - domain/learning-design
   - status/v1
   - status/foundational
+  - revised/v10
 verse-s: 32
-verse-c: 3
-verse-i: 288
-verse-size: 69
+verse-c: 5
+verse-i: 800
+verse-size: 96
 verse-E: 376
 verse-mi: 4140.2112
 verse-md: 11.0112
@@ -75,3 +76,9 @@ From Greek *symbolon*, "token, sign" + Latin *massa*, "lump, weight".
 > "The circle became heavy with symbolic mass as each person added their object to the centre."
 
 > "Her story had become a relic — not just of her past, but of everyone who needed it."
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Mass, tempo and integration are linked: high symbolic mass can require more time to integrate (see [[speed-of-connection]] and [[coherence-gap]]). The interaction remains a research proposition, not a physical law. Distinguish semantic significance from operational link counts.

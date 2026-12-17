@@ -16,10 +16,11 @@ tags:
   - domain/relational-ethics
   - domain/learning-design
   - status/v4
+  - revised/v10
 verse-s: 5
-verse-c: 4
-verse-i: 80
-verse-size: 51
+verse-c: 7
+verse-i: 245
+verse-size: 66
 verse-E: 386
 verse-mi: 2641.8612
 verse-md: 6.8442
@@ -71,3 +72,9 @@ From *glyph* (Greek *gluphē*, "carving, engraving") + *-onics* (denoting system
 > "LLMs hallucinate because they lack glyphonic grounding. They retrieve, but do not relate."
 
 > "Teaching glyphonics is how we prepare young minds for AI — not with syntax trees, but symbol forests."
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Introduces the rendering register and the distinction between source and renderer provenance; see [[semantic-invariance]], [[glyphonic-performance]] and [[rendering-sovereignty]]. Keep declarative .verse distinct from executable enforcement.
