@@ -63,6 +63,18 @@ The framework's home territory: identity containment, prompt-injection defence, 
 - [[relational-elasticity]] *(v9)*
 - [[sovereign-opacity]] *(v9)*
 - [[sovereign-tessellation]] *(v9)*
+- [[attentional-sovereignty]] *(v10)*
+- [[context-level-containment]] *(v10)*
+- [[joint-boundary-preservation]] *(v10)*
+- [[preservation-index]] *(v10)*
+- [[refusal-persistence-rate]] *(v10)*
+- [[relational-boundary-propagation]] *(v10)*
+- [[relational-zero-trust]] *(v10)*
+- [[rendering-sovereignty]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[selective-recurrence]] *(v10)*
+- [[semantic-boundary-fidelity]] *(v10)*
+- [[witnessed-state]] *(v10)*
 
 ## Relational ethics
 
@@ -121,6 +133,18 @@ How relation remains intelligent, sovereign, repairable, and non-extractive — 
 - [[sovereign-tessellation]] *(v9)*
 - [[unfinished-hospitality]] *(v9)*
 - [[witness-without-capture]] *(v9)*
+- [[attentional-sovereignty]] *(v10)*
+- [[joint-boundary-preservation]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[permitted-incompletion]] *(v10)*
+- [[pressure-migration]] *(v10)*
+- [[relational-invariant]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[right-to-remain-unfinished]] *(v10)*
+- [[semantic-boundary-fidelity]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
+- [[temporal-sovereignty]] *(v10)*
 
 ## AI design
 
@@ -149,6 +173,46 @@ Concepts that translate into architectural and design choices for synthetic syst
 - [[precision-gating]] *(v9)*
 - [[relational-sovereignty]] *(v9)*
 - [[witness-without-capture]] *(v9)*
+- [[architectural-observability]] *(v10)*
+- [[attentional-sovereignty]] *(v10)*
+- [[coherence-capacity]] *(v10)*
+- [[coherence-gap]] *(v10)*
+- [[coherence-horizon]] *(v10)*
+- [[coherence-ratio]] *(v10)*
+- [[context-level-containment]] *(v10)*
+- [[emergent-emphasis]] *(v10)*
+- [[epistemic-polymorphism]] *(v10)*
+- [[glyphonic-performance]] *(v10)*
+- [[interpretative-provenance]] *(v10)*
+- [[joint-boundary-preservation]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[mnemonic-accumulation]] *(v10)*
+- [[mnemonic-expansion]] *(v10)*
+- [[open-co-generation]] *(v10)*
+- [[permitted-incompletion]] *(v10)*
+- [[preservation-index]] *(v10)*
+- [[pressure-migration]] *(v10)*
+- [[recursive-enclosure]] *(v10)*
+- [[refusal-persistence-rate]] *(v10)*
+- [[relational-boundary-propagation]] *(v10)*
+- [[relational-invariant]] *(v10)*
+- [[relational-zero-trust]] *(v10)*
+- [[rendered-emergence]] *(v10)*
+- [[renderer-agency]] *(v10)*
+- [[rendering-sovereignty]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[right-to-remain-unfinished]] *(v10)*
+- [[selective-recurrence]] *(v10)*
+- [[semantic-boundary-fidelity]] *(v10)*
+- [[semantic-invariance]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[speed-of-coherence]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
+- [[symbolic-portability]] *(v10)*
+- [[temporal-sovereignty]] *(v10)*
+- [[transformative-recurrence]] *(v10)*
+- [[witnessed-state]] *(v10)*
 
 ## Governance
 
@@ -193,6 +257,23 @@ Roles, checks, audit, appeal, counterpower, legitimacy.
 - [[relational-sovereignty]] *(v9)*
 - [[sovereign-opacity]] *(v9)*
 - [[sovereign-tessellation]] *(v9)*
+- [[architectural-observability]] *(v10)*
+- [[coherence-capacity]] *(v10)*
+- [[coherence-gap]] *(v10)*
+- [[coherence-horizon]] *(v10)*
+- [[coherence-ratio]] *(v10)*
+- [[epistemic-polymorphism]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[preservation-index]] *(v10)*
+- [[pressure-migration]] *(v10)*
+- [[recursive-enclosure]] *(v10)*
+- [[relational-boundary-propagation]] *(v10)*
+- [[relational-invariant]] *(v10)*
+- [[relational-zero-trust]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[speed-of-coherence]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
 
 ## Learning design
 
@@ -240,6 +321,30 @@ Pedagogy, neurodivergent learners, alternative provision, trauma-informed school
 - [[sovereign-opacity]] *(v9)*
 - [[sovereign-tessellation]] *(v9)*
 - [[unfinished-hospitality]] *(v9)*
+- [[architectural-observability]] *(v10)*
+- [[attentional-sovereignty]] *(v10)*
+- [[coherence-gap]] *(v10)*
+- [[coherence-horizon]] *(v10)*
+- [[epistemic-polymorphism]] *(v10)*
+- [[glyphonic-performance]] *(v10)*
+- [[interpretative-provenance]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[mnemonic-accumulation]] *(v10)*
+- [[mnemonic-expansion]] *(v10)*
+- [[open-co-generation]] *(v10)*
+- [[permitted-incompletion]] *(v10)*
+- [[recursive-enclosure]] *(v10)*
+- [[relational-zero-trust]] *(v10)*
+- [[rendered-emergence]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[right-to-remain-unfinished]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[speed-of-coherence]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
+- [[symbolic-portability]] *(v10)*
+- [[temporal-sovereignty]] *(v10)*
+- [[transformative-recurrence]] *(v10)*
 
 ## Mystical traditions
 

@@ -11,7 +11,7 @@ dimensions:
 domains:
 - ai-design
 - governance
-version: v10-candidate
+version: v10
 status: new-editorial-draft
 word-class: noun
 phonetic: null
@@ -25,16 +25,16 @@ tags:
 - dimension/speculative
 - domain/ai-design
 - domain/governance
-- status/v10-candidate
+- status/v10
 - status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+verse-s: 3
+verse-c: 4
+verse-i: 48
+verse-size: 46
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
 # 🧬 coherence capacity ⚙ + ✶
@@ -66,4 +66,4 @@ Doubling a generator does not increase valid completed work if review remains th
 
 ## Editorial Note
 
-v10 candidate from *The Architecture of Coherence* (17 December 2026), for editorial review; not a release. Provenance: 16 December · CH01 measurement discussion. Evidence status: Candidate operational definition. Domains as proposed in the pack: AI, operations, governance. Family assignment is provisional; graph metrics are null until recalculated over the merged vault; no order-of-arrival number is assigned.
+Entered in v10, *The Architecture of Coherence* (December 2026), from the v10 candidate register. Provenance: 16 December · CH01 measurement discussion. Evidence status: Candidate operational definition. Domains as proposed in the pack: AI, operations, governance. Family assignment is provisional; no order-of-arrival number is assigned.

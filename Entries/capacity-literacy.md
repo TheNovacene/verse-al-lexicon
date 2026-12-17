@@ -33,9 +33,9 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
-verse-s: 7
+verse-s: 8
 verse-c: 4
-verse-i: 112
+verse-i: 128
 verse-size: 56
 verse-E: 0
 verse-mi: 0

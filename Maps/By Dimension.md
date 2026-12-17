@@ -72,6 +72,44 @@ Read as operational language: it can be built, coded, or enacted.
 - [[sovereign-tessellation]] *(v9)*
 - [[unfinished-hospitality]] *(v9)*
 - [[witness-without-capture]] *(v9)*
+- [[architectural-observability]] *(v10)*
+- [[attentional-sovereignty]] *(v10)*
+- [[coherence-capacity]] *(v10)*
+- [[coherence-gap]] *(v10)*
+- [[coherence-horizon]] *(v10)*
+- [[coherence-ratio]] *(v10)*
+- [[context-level-containment]] *(v10)*
+- [[emergent-emphasis]] *(v10)*
+- [[epistemic-polymorphism]] *(v10)*
+- [[glyphonic-performance]] *(v10)*
+- [[interpretative-provenance]] *(v10)*
+- [[joint-boundary-preservation]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[mnemonic-accumulation]] *(v10)*
+- [[open-co-generation]] *(v10)*
+- [[permitted-incompletion]] *(v10)*
+- [[preservation-index]] *(v10)*
+- [[pressure-migration]] *(v10)*
+- [[recursive-enclosure]] *(v10)*
+- [[refusal-persistence-rate]] *(v10)*
+- [[relational-boundary-propagation]] *(v10)*
+- [[relational-invariant]] *(v10)*
+- [[relational-zero-trust]] *(v10)*
+- [[rendered-emergence]] *(v10)*
+- [[renderer-agency]] *(v10)*
+- [[rendering-sovereignty]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[right-to-remain-unfinished]] *(v10)*
+- [[selective-recurrence]] *(v10)*
+- [[semantic-boundary-fidelity]] *(v10)*
+- [[semantic-invariance]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[speed-of-coherence]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[symbolic-portability]] *(v10)*
+- [[temporal-sovereignty]] *(v10)*
+- [[transformative-recurrence]] *(v10)*
+- [[witnessed-state]] *(v10)*
 
 ## 🜂 Poetic — lived and sensed experience
 
@@ -133,6 +171,22 @@ Read as experiential language: it carries charge, not instruction.
 - [[sovereign-tessellation]] *(v9)*
 - [[unfinished-hospitality]] *(v9)*
 - [[witness-without-capture]] *(v9)*
+- [[attentional-sovereignty]] *(v10)*
+- [[emergent-emphasis]] *(v10)*
+- [[glyphonic-performance]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[mnemonic-expansion]] *(v10)*
+- [[open-co-generation]] *(v10)*
+- [[permitted-incompletion]] *(v10)*
+- [[rendered-emergence]] *(v10)*
+- [[rendering-sovereignty]] *(v10)*
+- [[right-to-be-unread]] *(v10)*
+- [[right-to-remain-unfinished]] *(v10)*
+- [[sovereign-exit]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
+- [[temporal-sovereignty]] *(v10)*
+- [[transformative-recurrence]] *(v10)*
 
 ## ✶ Speculative — future architectures and thought experiments
 
@@ -193,3 +247,31 @@ Read as visionary language: an invitation to experiment, not a claim.
 ⊹⫷⟠⫸⊹
 
 *The full v1.5 set will populate these dimensions as it is imported.*
+- [[coherence-capacity]] *(v10)*
+- [[coherence-gap]] *(v10)*
+- [[coherence-horizon]] *(v10)*
+- [[coherence-ratio]] *(v10)*
+- [[emergent-emphasis]] *(v10)*
+- [[epistemic-polymorphism]] *(v10)*
+- [[glyphonic-performance]] *(v10)*
+- [[joint-boundary-preservation]] *(v10)*
+- [[law-of-coherent-recursion]] *(v10)*
+- [[mnemonic-accumulation]] *(v10)*
+- [[mnemonic-expansion]] *(v10)*
+- [[open-co-generation]] *(v10)*
+- [[preservation-index]] *(v10)*
+- [[pressure-migration]] *(v10)*
+- [[recursive-enclosure]] *(v10)*
+- [[refusal-persistence-rate]] *(v10)*
+- [[relational-boundary-propagation]] *(v10)*
+- [[relational-invariant]] *(v10)*
+- [[rendered-emergence]] *(v10)*
+- [[renderer-agency]] *(v10)*
+- [[selective-recurrence]] *(v10)*
+- [[semantic-boundary-fidelity]] *(v10)*
+- [[semantic-invariance]] *(v10)*
+- [[speed-of-coherence]] *(v10)*
+- [[speed-of-connection]] *(v10)*
+- [[sustainable-intelligence]] *(v10)*
+- [[symbolic-portability]] *(v10)*
+- [[transformative-recurrence]] *(v10)*

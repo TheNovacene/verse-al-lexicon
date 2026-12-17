@@ -19,10 +19,10 @@ tags:
   - domain/relational-ethics
   - status/v8
   - status/maxim-bearing
-verse-s: 7
+verse-s: 8
 verse-c: 15
-verse-i: 1575
-verse-size: 127
+verse-i: 1800
+verse-size: 128
 verse-E: 0
 verse-mi: 0
 verse-md: 0

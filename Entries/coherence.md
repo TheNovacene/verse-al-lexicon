@@ -17,10 +17,10 @@ tags:
   - domain/governance
   - status/v1
   - status/foundational
-verse-s: 21
+verse-s: 22
 verse-c: 7
-verse-i: 1029
-verse-size: 109
+verse-i: 1078
+verse-size: 106
 verse-E: 279
 verse-mi: 5611.0248
 verse-md: 20.1112

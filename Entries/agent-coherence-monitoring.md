@@ -18,10 +18,10 @@ tags:
   - domain/governance
   - status/v7
   - status/maxim-bearing
-verse-s: 12
+verse-s: 13
 verse-c: 15
-verse-i: 2700
-verse-size: 157
+verse-i: 2925
+verse-size: 155
 verse-E: 915
 verse-mi: 14259.4515
 verse-md: 15.5841

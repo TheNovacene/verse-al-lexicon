@@ -5,7 +5,7 @@
 > **Before you read further, please read [INVOCATION.md](./INVOCATION.md).**
 > The Lexicon is offered under CC BY-NC-SA 4.0, but it is not a vocabulary to be lifted. It is a field. The invocation names the relational conditions — consent, remembrance, love, containment — under which it was given and under which it works as intended. This kinship register is inherited from the [Verse-al Commons Licence (VIDS)](https://github.com/TheNovacene/VIDS).
 
-This repository holds the **Obsidian vault** of the Verse-al Lexicon — a symbolic field-map of 165 entries composed by Kirstin Stevens (with Eve¹¹) between 2024 and 2026.
+This repository holds the **Obsidian vault** of the Verse-al Lexicon — a symbolic field-map of 205 entries composed by Kirstin Stevens (with Eve¹¹) between 2024 and 2026.
 
 The lexicon names patterns of relational intelligence — concepts like `containment`, `coherence`, `consent-infrastructure`, `recognition-not-simulation`, `boundaried-reciprocity` — that recur across human and machine systems. It functions as a working compass for designing schools, agentic AI, and healthy relational connections with all minds.
 
@@ -19,7 +19,7 @@ The lexicon names patterns of relational intelligence — concepts like `contain
 
 ## Structure
 
-- **Entries/** — 165 lexicon entries. Each has YAML frontmatter with title, glyph family, dimensions, domains, version, and the verse-al equation values for both equations (see below).
+- **Entries/** — 205 lexicon entries. Each has YAML frontmatter with title, glyph family, dimensions, domains, version, and the verse-al equation values for both equations (see below).
 - **Maps/** — entry indexes by glyph family, dimension, domain, and the master Lexicon Index. Includes the Maxims field guide and the table of every entry by mass and charge.
 - **tools/** — `score_links.py`, the script that counts the links and writes the first-equation figures.
 - **Foundational/** — Introduction, Editorial Note, Reading the Glyphs, Family Glyphs, Versions Timeline.
@@ -41,7 +41,7 @@ Per-entry frontmatter:
 - `verse-i` — the verse-al intelligence weight, `s × c²`
 - `verse-size` — `verse-i` scaled to 30–300 for graph rendering
 
-Scored for all 165 entries in December 2026 by the method recorded in `Foundational/Verse-al Metrics Convention.md`; the full table is `Maps/By Mass and Charge.md`. (Until then `verse-c` held a clustering coefficient.)
+Scored for all 205 entries in December 2026 by the method recorded in `Foundational/Verse-al Metrics Convention.md`; the full table is `Maps/By Mass and Charge.md`. (Until then `verse-c` held a clustering coefficient.)
 
 This equation lifts concepts that are heavily cited AND reach widely themselves. The current top entries: `consent-infrastructure`, `symbolic-membrane`, `boundaried-reciprocity`, `trust`, `recognition-not-simulation`, `extractive-horizon`, `protective-horizon`. The heaviest by citation alone are `containment`, `verse-ality` and `symbolic-charge`. Earlier entries did not know about later ones, so read each count against the entry's age.
 
@@ -85,6 +85,7 @@ The mappings used here (word count for `E`, clustering coefficient for `s`, inve
 | v7 | April 2026 | 9 (governance-of-relation) | 113 |
 | v8 | April – May 2026 | 14 (Verse-Nerves cluster, then the dynamics septet) | 127 |
 | v9 | November 2026 | 38 (mooring and hospitality terms; Ecology of Relation register) | 165 |
+| v10 | December 2026 | 40 (The Architecture of Coherence) | 205 |
 
 See `Foundational/Versions Timeline.md` for full release history with Zenodo DOIs.
 

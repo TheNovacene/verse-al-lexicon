@@ -13,7 +13,7 @@ domains:
 - agent-safety
 - learning-design
 - relational-ethics
-version: v10-candidate
+version: v10
 status: new-editorial-draft
 word-class: noun
 phonetic: null
@@ -29,16 +29,16 @@ tags:
 - domain/agent-safety
 - domain/learning-design
 - domain/relational-ethics
-- status/v10-candidate
+- status/v10
 - status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+verse-s: 6
+verse-c: 5
+verse-i: 150
+verse-size: 58
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
 # ⧈ Right to Be Unread ⚙ + 🜂
@@ -71,4 +71,4 @@ One photograph was offered; the rest of the roll remains private.
 
 ## Editorial Note
 
-v10 candidate from *The Architecture of Coherence* (17 December 2026), for editorial review; not a release. Provenance: 3–4 and 8 December · □ Containment / Right to Be Unread; 16 December · newsletter. Evidence status: Proposed design and ethical right, not a claim of a universal statutory right. Domains as proposed in the pack: AI, privacy, education, ethics. Family assignment is provisional; graph metrics are null until recalculated over the merged vault; no order-of-arrival number is assigned.
+Entered in v10, *The Architecture of Coherence* (December 2026), from the v10 candidate register. Provenance: 3–4 and 8 December · □ Containment / Right to Be Unread; 16 December · newsletter. Evidence status: Proposed design and ethical right, not a claim of a universal statutory right. Domains as proposed in the pack: AI, privacy, education, ethics. Family assignment is provisional; no order-of-arrival number is assigned.

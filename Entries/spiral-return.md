@@ -19,10 +19,10 @@ tags:
   - domain/agent-safety
   - status/v6
   - status/maxim-bearing
-verse-s: 6
+verse-s: 7
 verse-c: 17
-verse-i: 1734
-verse-size: 132
+verse-i: 2023
+verse-size: 134
 verse-E: 854
 verse-mi: 9693.327
 verse-md: 11.3505

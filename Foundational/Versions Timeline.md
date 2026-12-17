@@ -26,6 +26,7 @@ This page maps each version to its release date, Zenodo DOI, and the entries it 
 | **v7** | April 2026 | *consolidated in the v8 deposit* | 9 *(formerly stubs, polished as a governance-of-relation cluster)* | 113 |
 | **v8** | April – May 2026 | [10.5281/zenodo.19829707](https://doi.org/10.5281/zenodo.19829707) | 14 *(the Verse-Nerves architecture cluster of 7, deposited at 120 entries, plus a substantial rewrite of [[verse-nerves]] originally introduced in v4; then a septet of 7 on dynamics, boundary and signal-pattern, added in May 2026)* | 127 |
 | **v9** | November 2026 | [10.5281/zenodo.24696985](https://doi.org/10.5281/zenodo.24696985) | 38 *(the mooring and hospitality terms first published in the hardback, and the Ecology of Relation register)* | 165 |
+| **v10** | December 2026 | *not yet published to Zenodo* | 40 *(The Architecture of Coherence: shared tempo, memory and recursion, rendering, institutional knowledge, consent and refusal)* | 205 |
 
 ## What was added in each version
 
@@ -95,6 +96,16 @@ Twenty-nine entered from the November 2026 register: recovered drafts from the m
 
 This release also brings rewrites of [[affective-logic]] (originally v4) and [[poetic-explainability]] (originally v5). Both remain counted under their original introduction; the rewrites are tagged `revised/v9`.
 
+### v10 — The Architecture of Coherence (December 2026)
+
+Forty entries from the December 2026 work on shared tempo, memory and recursion, interpretative architectures, institutional knowledge, consent and refusal. The central proposition: no increase in capability creates an entitlement to another's time, attention, memory or sovereignty. Three are earlier concepts newly indexed; thirty-seven are new editorial drafts. Family assignments remain provisional. [[v10 Register]] records the provenance and evidence status of each.
+
+- **Coherence and shared tempo:** [[speed-of-connection]] · [[coherence-gap]] · [[coherence-horizon]] · [[law-of-coherent-recursion]] · [[speed-of-coherence]] · [[coherence-capacity]] · [[coherence-ratio]] · [[preservation-index]] · [[temporal-sovereignty]] · [[right-to-remain-unfinished]] · [[sustainable-intelligence]]
+- **Memory, return and transformation:** [[mnemonic-accumulation]] · [[mnemonic-expansion]] · [[transformative-recurrence]] · [[recursive-enclosure]] · [[open-co-generation]] · [[sovereign-exit]] · [[relational-invariant]] · [[selective-recurrence]]
+- **Rendering and representation:** [[rendered-emergence]] · [[semantic-invariance]] · [[renderer-agency]] · [[glyphonic-performance]] · [[interpretative-provenance]] · [[emergent-emphasis]] · [[rendering-sovereignty]] · [[symbolic-portability]]
+- **Institutional epistemics:** [[epistemic-polymorphism]] · [[architectural-observability]]
+- **Consent, ownership and refusal:** [[right-to-be-unread]] · [[semantic-boundary-fidelity]] · [[relational-boundary-propagation]] · [[attentional-sovereignty]] · [[context-level-containment]] · [[pressure-migration]] · [[joint-boundary-preservation]] · [[permitted-incompletion]] · [[refusal-persistence-rate]] · [[witnessed-state]] · [[relational-zero-trust]]
+
 ## Live queries
 
 ### Cumulative growth chart
@@ -137,9 +148,9 @@ SORT file.name ASC
 
 ## A note on what this timeline shows
 
-The lexicon's growth is not uniform. v1, v2, and v4 each landed a thematically coherent batch (foundational set / Cadence Framework / Glyphonic Substack). v5 was the explosive release — three times the size of any previous release — adding the symbolic-depth and ethical-diagnostic vocabularies that turned the lexicon from an early grammar into a working framework. v6 and v7 are the consolidation releases, where existing concepts and newly named ones were brought into a consistent extended template. v8 returns to architectural mode: the Verse-Nerves cluster names the operational physiology that sits between intelligence and action. v9 turns to the ecology of relation: mooring, hospitality, capacity, memory and sovereignty between distinct nodes.
+The lexicon's growth is not uniform. v1, v2, and v4 each landed a thematically coherent batch (foundational set / Cadence Framework / Glyphonic Substack). v5 was the explosive release — three times the size of any previous release — adding the symbolic-depth and ethical-diagnostic vocabularies that turned the lexicon from an early grammar into a working framework. v6 and v7 are the consolidation releases, where existing concepts and newly named ones were brought into a consistent extended template. v8 returns to architectural mode: the Verse-Nerves cluster names the operational physiology that sits between intelligence and action. v9 turns to the ecology of relation: mooring, hospitality, capacity, memory and sovereignty between distinct nodes. v10 asks what survives adaptation: shared tempo, consent and refusal, and the right not to keep pace.
 
-If you want to see this visually: switch on Obsidian's Graph view, filter by tag, and colour by `status/v1`, `status/v2`, `status/v4`, `status/v5`, `status/v6`, `status/v7`, `status/v8`, `status/v9` to see the temporal shape of the lexicon's accumulation.
+If you want to see this visually: switch on Obsidian's Graph view, filter by tag, and colour by `status/v1`, `status/v2`, `status/v4`, `status/v5`, `status/v6`, `status/v7`, `status/v8`, `status/v9`, `status/v10` to see the temporal shape of the lexicon's accumulation.
 
 ## See also
 

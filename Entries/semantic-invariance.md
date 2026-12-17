@@ -10,7 +10,7 @@ dimensions:
 - speculative
 domains:
 - ai-design
-version: v10-candidate
+version: v10
 status: new-editorial-draft
 word-class: noun
 phonetic: null
@@ -23,16 +23,16 @@ tags:
 - dimension/mechanic
 - dimension/speculative
 - domain/ai-design
-- status/v10-candidate
+- status/v10
 - status/new-editorial-draft
-verse-s: null
-verse-c: null
-verse-i: null
-verse-size: null
-verse-E: null
-verse-mi: null
-verse-md: null
-verse-mi-size: null
+verse-s: 5
+verse-c: 4
+verse-i: 80
+verse-size: 51
+verse-E: 0
+verse-mi: 0
+verse-md: 0
+verse-mi-size: 0
 ---
 
 # ⟁ semantic invariance ⚙ + ✶
@@ -64,4 +64,4 @@ An illustrated poem may change layout without changing who may read a sealed lin
 
 ## Editorial Note
 
-v10 candidate from *The Architecture of Coherence* (17 December 2026), for editorial review; not a release. Provenance: 6 December · VerseLang rendering discussion. Evidence status: Proposed specification. Domains as proposed in the pack: AI, software, translation, art. Family assignment is provisional; graph metrics are null until recalculated over the merged vault; no order-of-arrival number is assigned.
+Entered in v10, *The Architecture of Coherence* (December 2026), from the v10 candidate register. Provenance: 6 December · VerseLang rendering discussion. Evidence status: Proposed specification. Domains as proposed in the pack: AI, software, translation, art. Family assignment is provisional; no order-of-arrival number is assigned.

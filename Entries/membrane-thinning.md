@@ -22,7 +22,7 @@ tags:
 verse-s: 14
 verse-c: 15
 verse-i: 3150
-verse-size: 168
+verse-size: 160
 verse-E: 812
 verse-mi: 13084.568
 verse-md: 16.114
