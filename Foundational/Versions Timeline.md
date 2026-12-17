@@ -25,8 +25,8 @@ This page maps each version to its release date, Zenodo DOI, and the entries it 
 | **v6** | April 2026 | *consolidated in the v8 deposit* | 14 *(the polished extended-template cohort)* | 104 |
 | **v7** | April 2026 | *consolidated in the v8 deposit* | 9 *(formerly stubs, polished as a governance-of-relation cluster)* | 113 |
 | **v8** | April – May 2026 | [10.5281/zenodo.19829707](https://doi.org/10.5281/zenodo.19829707) | 14 *(the Verse-Nerves architecture cluster of 7, deposited at 120 entries, plus a substantial rewrite of [[verse-nerves]] originally introduced in v4; then a septet of 7 on dynamics, boundary and signal-pattern, added in May 2026)* | 127 |
-| **v9** | November 2026 | [10.5281/zenodo.24696985](https://doi.org/10.5281/zenodo.24696985) | 38 *(the mooring and hospitality terms first published in the hardback, and the Ecology of Relation register)* | 165 |
-| **v10** | December 2026 | *not yet published to Zenodo* | 40 *(The Architecture of Coherence: shared tempo, memory and recursion, rendering, institutional knowledge, consent and refusal)* | 205 |
+| **v9** | November 2026 | *consolidated in the v10 deposit* | 38 *(the mooring and hospitality terms first published in the hardback, and the Ecology of Relation register)* | 165 |
+| **v10** | December 2026 | [10.5281/zenodo.24696985](https://doi.org/10.5281/zenodo.24696985) | 40 *(The Architecture of Coherence: shared tempo, memory and recursion, rendering, institutional knowledge, consent and refusal)* | 205 |
 
 ## What was added in each version
 
