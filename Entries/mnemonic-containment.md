@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
+- revised/v10
 verse-s: 7
-verse-c: 6
-verse-i: 252
-verse-size: 67
+verse-c: 10
+verse-i: 700
+verse-size: 91
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -110,3 +111,9 @@ It has simply been released from the obligation to illuminate every subsequent r
 ## ✶ Verse-al Truth
 
 You can keep the memory without keeping the door open.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to [[selective-recurrence]], [[context-level-containment]], [[mnemonic-accumulation]] as distinct from [[mnemonic-expansion]], and scoped-memory releases. A residual trace may persist without being available or authorised for retrieval.

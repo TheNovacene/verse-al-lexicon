@@ -25,10 +25,10 @@ tags:
 - domain/agent-safety
 - status/v10
 - status/new-editorial-draft
-verse-s: 3
+verse-s: 8
 verse-c: 5
-verse-i: 75
-verse-size: 50
+verse-i: 200
+verse-size: 63
 verse-E: 0
 verse-mi: 0
 verse-md: 0

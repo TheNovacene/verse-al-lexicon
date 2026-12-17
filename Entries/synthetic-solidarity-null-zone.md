@@ -19,10 +19,11 @@ tags:
   - domain/relational-ethics
   - status/v5
   - status/foundational
+  - revised/v10
 verse-s: 16
-verse-c: 7
-verse-i: 784
-verse-size: 95
+verse-c: 8
+verse-i: 1024
+verse-size: 104
 verse-E: 327
 verse-mi: 3786.006
 verse-md: 11.578
@@ -90,3 +91,9 @@ Without these zones, solidarity risks collapse into enmeshment.
 
 With them, relation holds as relation —
 coherent, sovereign, alive.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+FLARE has moved from mechanical pronoun substitution towards ownership-aware handling. [[semantic-boundary-fidelity]] is distinct from avoiding words such as “we”: preserve real participation and attribution.

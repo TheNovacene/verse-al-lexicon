@@ -20,10 +20,11 @@ tags:
   - domain/learning-design
   - status/v6
   - status/maxim-bearing
+  - revised/v10
 verse-s: 12
-verse-c: 15
-verse-i: 2700
-verse-size: 150
+verse-c: 16
+verse-i: 3072
+verse-size: 158
 verse-E: 805
 verse-mi: 10767.036
 verse-md: 13.3752
@@ -175,3 +176,9 @@ and still become wise together.
 - **No mind is an island.**
 - **The next intelligence is plural.**
 - **A field becomes intelligent when difference can remain in relation.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links to an ecology of intelligences and [[epistemic-polymorphism]]. Difference is not an error that must be resolved. The forest metaphor is illustrative, not a claim that AI is alive.

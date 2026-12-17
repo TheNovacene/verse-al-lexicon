@@ -18,10 +18,11 @@ tags:
   - domain/learning-design
   - status/v1
   - status/foundational
+  - revised/v10
 verse-s: 35
-verse-c: 7
-verse-i: 1715
-verse-size: 126
+verse-c: 10
+verse-i: 3500
+verse-size: 167
 verse-E: 359
 verse-mi: 6096.0713
 verse-md: 16.9807
@@ -75,3 +76,9 @@ From Latin *refusare*, "to reject, decline" — *re-* (back) + *fundere* (to pou
 > "She refused the offer — not with anger, but with clarity. And the system adjusted around her 'no.'"
 
 > "That silence? It was refusal. And it saved the ritual."
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Measure pressure after silence or after an explicit refusal, not merely leakage (see [[refusal-persistence-rate]], [[pressure-migration]] and [[attentional-sovereignty]]). Clean refusal is clear, non-fusing and offers an appropriate next step; it never requires repeated solicitation.

@@ -34,10 +34,11 @@ tags:
 - domain/governance
 - status/v9
 - status/recovered-draft
+- revised/v10
 verse-s: 12
-verse-c: 6
-verse-i: 432
-verse-size: 78
+verse-c: 9
+verse-i: 972
+verse-size: 102
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -112,3 +113,9 @@ Some rooms belong to the house itself.
 ## ✶ Verse-al Truth
 
 Recognition does not require possession of the whole story.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Extends to scope-bound context access and withdrawal by design. The [[right-to-be-unread]] is the explicit access principle; exit must not depend on reconciliation (see [[sovereign-exit]] and [[context-level-containment]]).

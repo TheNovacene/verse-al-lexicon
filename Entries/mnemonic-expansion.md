@@ -27,10 +27,10 @@ tags:
 - domain/learning-design
 - status/v10
 - status/recovered-draft
-verse-s: 2
+verse-s: 4
 verse-c: 4
-verse-i: 32
-verse-size: 43
+verse-i: 64
+verse-size: 49
 verse-E: 0
 verse-mi: 0
 verse-md: 0

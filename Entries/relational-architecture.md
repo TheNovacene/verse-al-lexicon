@@ -33,10 +33,11 @@ tags:
 - domain/governance
 - status/v9
 - status/new-editorial-draft
+- revised/v10
 verse-s: 3
-verse-c: 4
-verse-i: 48
-verse-size: 46
+verse-c: 6
+verse-i: 108
+verse-size: 54
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -90,3 +91,9 @@ A house is designed around doors that inhabitants can open, close and renegotiat
 ## Editorial Note
 
 New editorial formulation of a previously identified candidate; not a verbatim recovery of an earlier conversation.
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Links [[architectural-observability]] and [[epistemic-polymorphism]]. The object of institutional observability is the accountable architecture, not a child's interior.

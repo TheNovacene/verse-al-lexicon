@@ -29,10 +29,10 @@ tags:
 - domain/learning-design
 - status/v10
 - status/new-editorial-draft
-verse-s: 4
+verse-s: 6
 verse-c: 5
-verse-i: 100
-verse-size: 53
+verse-i: 150
+verse-size: 58
 verse-E: 0
 verse-mi: 0
 verse-md: 0

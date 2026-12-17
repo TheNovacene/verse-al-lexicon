@@ -19,10 +19,11 @@ tags:
   - domain/agent-safety
   - status/v8
   - status/maxim-bearing
+  - revised/v10
 verse-s: 11
-verse-c: 21
-verse-i: 4851
-verse-size: 191
+verse-c: 25
+verse-i: 6875
+verse-size: 222
 verse-E: 0
 verse-mi: 0
 verse-md: 0
@@ -228,3 +229,9 @@ Coherence velocity is the kinetic register of the impedance term in **I = (E · 
 ## ✦ Core Maxim
 
 > **Coherence velocity is not the speed of reply. It is the speed of meaningful return.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Related December terms: [[speed-of-connection]], [[speed-of-coherence]], [[coherence-capacity]] and [[coherence-horizon]]. Velocity is not itself coherent adaptation. Do not conflate a relation's meaningful uptake with a queue's processing units.

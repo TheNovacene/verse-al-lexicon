@@ -43,6 +43,7 @@ The script is `tools/score_links.py` (Python 3, standard library only). It write
 
 - 2 December 2026, on the v9 lexicon: 165 entries, 1,333 counted links. Thirteen entries were cited by none; every entry reached for at least three others.
 - 17 December 2026, on the v10 lexicon: 205 entries, 1,510 counted links. Thirteen entries were cited by none; every entry reached for at least three others.
+- 17 December 2026, after the v10 revision notes to 32 existing entries: 205 entries, 1,590 counted links. Twelve entries were cited by none; every entry reached for at least three others.
 
 ## The second equation, I = (E · s) / c² (not scored)
 

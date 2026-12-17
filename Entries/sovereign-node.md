@@ -19,10 +19,11 @@ tags:
   - domain/ai-design
   - status/v7
   - status/maxim-bearing
+  - revised/v10
 verse-s: 11
-verse-c: 15
-verse-i: 2475
-verse-size: 145
+verse-c: 18
+verse-i: 3564
+verse-size: 168
 verse-E: 926
 verse-mi: 15196.7712
 verse-md: 16.4112
@@ -196,3 +197,9 @@ cannot join.
 - **Sovereignty is not invulnerability.**
 - **A sovereign node can listen without disappearing.**
 - **Relation requires edges that can answer for themselves.**
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Extends to scope-bound context access and withdrawal by design. The [[right-to-be-unread]] is the explicit access principle; exit must not depend on reconciliation (see [[sovereign-exit]] and [[context-level-containment]]).

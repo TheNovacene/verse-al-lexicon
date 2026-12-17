@@ -16,10 +16,11 @@ tags:
   - domain/relational-ethics
   - domain/learning-design
   - status/v1
+  - revised/v10
 verse-s: 7
-verse-c: 7
-verse-i: 343
-verse-size: 73
+verse-c: 10
+verse-i: 700
+verse-size: 91
 verse-E: 297
 verse-mi: 3671.4546
 verse-md: 12.3618
@@ -71,3 +72,9 @@ From Old English *stilnes*, "quietness, silence, tranquility"; from *stille*, "m
 > "Stillness is not delay — it's preparation. A signal in the waiting."
 
 > "When she stopped speaking, the most powerful part of the ritual began — the stillness did the rest."
+
+## ⟡ December 2026 revision (v10)
+
+*Added 17 December 2026 from* The Architecture of Coherence *(see [[v10 Register]]). The entry above is unchanged and remains counted under its original version.*
+
+Cross-links [[permitted-incompletion]], [[temporal-sovereignty]] and the unfinished person ([[right-to-remain-unfinished]]). Pear time keeps its original orchard provenance and its mirror.loop.broken() context.
